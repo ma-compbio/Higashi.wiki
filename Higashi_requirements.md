@@ -1,0 +1,25 @@
+# Requirements
+**Running Higashi**
+- Python (>=3.5.0, tested on 3.7.9)
+- h5py (tested on 2.10.0)
+- numpy (tested on 1.19.2)
+- pandas (tested on 1.1.3)
+- pytorch (tested on 1.4.0)
+- fbpca (tested on 1.0.0)
+- scikit-learn (tested on 0.23.2)
+- tqdm (tested on 4.50.2)
+
+**Generating visualization plots (Higashi-vis)**
+- seaborn
+- matplotlib
+- UMAP
+
+**Interactive visualization sessions (Higashi-vis)**
+- bokeh (tested on 2.1.1)
+- PIL (tested on 7.2.0)
+- cachetools (tested on 4.1.1)
+
+# Installation
+1. Install all the dependencies listed above
+2. `git clone https://github.com/ma-compbio/Higashi/`
+3. Run Higashi
