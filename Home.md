@@ -20,5 +20,6 @@ Higashi is a computational framework for scHi-C analysis with the following feat
 
 Follow the links below to get started:
 
-xxx
+- [Installation](Higashi-Requirements)
+- [Usage](Higashi-Usage)
 
