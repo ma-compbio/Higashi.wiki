@@ -1,0 +1,41 @@
+All these input files should be put under the same directory. The path to this directory will be needed when configure the input files (See details in [Usage](Higashi-Usage)). 
+1. `data.txt`, a tab separated file with the following columns: `['cell_name','cell_id', 'chrom1', 'pos1', 'chrom2', 'pos2', 'count']`. The meaning for these columns are:
+    1. `cell_name`: (str), name for each cell, can be the cellular barcode or any random name. Must be unique for eachcell
+    2. `cell_id`: (int), id for each cell, start from 0. Recommend to be continuous (0, 1, 2, ..., #cell - 1)
+    3. `chrom1`: (str), chromosome name for fragment 1
+    4. `pos1`: (int), location for fragment 1
+    5. `chrom2`: (str), chromosome name for fragment 2
+    6. `pos2`: (int), location for fragment 2. Note that only intra-chromosomal reads are used in Higashi. There is no need to guarantee that fragment 2 has larger coordinate value than fragment 1 as the following processing code would take care of it.
+    7. `count`: (int or float), count number or normalized weight for the interaction.
+
+2. `label_info.pickle`, a python pickle file of a dictionary storing labeled information of cells. If there is no labeled information, please create an empty dictionary in python and save it as a pickle. An example of the structure of the dictionary and how to save it as the pickle:
+  
+  ```python
+  import pickle
+  output_label_file = open("label_info.pickle", "wb")
+  label_info = {
+    'cell type': ['GM12878', 'K562', 'NHEK',.....,'GM12878'],
+    'coverage':[12000, 14000, ...., 15000],
+    'batch':['batch_1', 'batch_1',..., 'batch_2'],
+    ...
+  }
+  pickle.dump(label_info, output_label_file)
+  ``` 
+   The order of the labeled vector should be consistent with the `cell_id` column of the `data.txt`
+  
+ 3. **(Optional)** `sc_signal.hdf5`, a hdf5 file for storing the coassayed signals. The structure of the hdf5 file:
+ 
+ ```
+ .
+ ├── signal1
+ │   ├── bin (information about entries in the signal 1 file. If the signal 1 is not based on genomic coordinates, left this option out)
+ │   │   ├── chrom
+ │   │   ├── start
+ │   │   └── end
+ │   ├── 0 (signals, size should be the same as signal1/bin/chrom)
+ │   ├── 1
+ │   └── 2
+ └── signal2
+ │   ├── ...
+ └──
+```
