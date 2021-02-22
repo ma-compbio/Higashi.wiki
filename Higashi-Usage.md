@@ -59,8 +59,6 @@ Fill in the `{CONFIG_PATH}` with the path to the configuration JSON file that yo
 - extract data from the data.txt and turn that into the format of hyperedges (triplets)
 - create contact maps based on sparse scHi-C for visualization, baseline model, and generate node attributes
 - run linear convolution + random-walk-with-restart (scHiCluster) to impute the contact maps as baseline and visualization
-- **(Optional)** smooth the contact maps 
-- **(Optional)** quantile normalization
 - generate node attributes
 - **(Optional)** process co-assayed signals
 
