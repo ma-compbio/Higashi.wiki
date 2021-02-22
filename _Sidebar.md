@@ -1,5 +1,5 @@
 # Higashi 
-## Introduction
-## Installation
-## File formats
-## Usage
+- Introduction
+- Installation
+- File formats
+- Usage
