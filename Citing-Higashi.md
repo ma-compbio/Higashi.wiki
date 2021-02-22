@@ -1,7 +1,4 @@
 
-
-## Cite
-
 Cite our paper by
 
 ```
