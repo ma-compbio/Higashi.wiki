@@ -6,10 +6,10 @@
 - [[Output Files]]
 
 # Higashi-analysis
-- Introduction
-- Single cell TAD calling
-- Single cell A/B compartment calling
-- Visualization of analysis results
+- [Introduction](Higashi-analysis)
+- [[Single cell TAD calling]]
+- [[Single cell A/B compartment calling]]
+- [[Visualization of analysis results]]
 
 # Higashi-vis
 - [Introduction](Higashi-vis)
