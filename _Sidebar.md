@@ -11,9 +11,8 @@
 - Visualization of analysis results
 
 # Higashi-vis
-- Introduction
-- Installation
-- Usage
+- [Introduction](Higashi_vis)
+- [Usage](Higashi_vis_usage)
 
 # Tutorials
 
