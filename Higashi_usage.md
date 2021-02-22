@@ -1,0 +1,78 @@
+# Step 1: Configure the running parameters
+All customizable parameters are stored in a JSON config file. An example config file can be found in `config_dir/example.JSON`. The path to this JSON config file will be needed in Step 3.
+
+## Input data related parameters
+
+| params       |Type | description                  | example                   |
+|--------------|-----|------------------------------|---------------------------|
+| config_name| str| Name of this configuration, will be used in visualization tool |"sn-m3C-seq-with_meth"
+|  data_dir| str| Directory where the data are stored | "/sn-m3C-seq"
+|  temp_dir| str| Directory where the temporary files will be stored. An empty folder will be created if it doesn't exists. | "../Temp/sn-m3C_1Mb"
+|  genome_reference_path| str| Path of the genome reference file from USCS  Genome Browser, will be usde to generate bin nodes | "../hg19.chrom.sizes.txt"
+|  cytoband_path| str|Path of the cytoband reference file from USCS Genome Browser, will be used to remove centromere regions | "../cytoBand_hg19.txt"
+|  coassay| bool | Using co-assayed signals or not | true
+|  coassay_signal| str| Name of the co-assayed signals in the hdf5 file to use (can be empy) | "meth_cg-100kb-cg_rate"
+|  batch_id  | str | Optional. The name of the batch id information stored in `label_info.pickle`. The corresponding information would be used to remove batch effects | "batch id"
+
+## Training process related parameters
+| params       |Type | description                  | example                   |
+|--------------|-----|------------------------------|---------------------------|
+|  chrom_list| str| List of chromosomes to train the model on. The name convention should be the same as the data.txt and the genome_reference file | ["chr1", "chr2","chr3","chr4","chr5"]
+|  resolution|int| Resolution for training and imputation. | 1000000
+|  resolution_cell|int| Resolution for generate attributes of the cell nodes. Recommend to use 1Mb or 500Kb for computational efficiency. | 1000000
+|  local_transfer_range| int| Number of neighboring bins in 1D genomic distance to consider during imputation (similar to the window size of linear convolution) | 1
+|  dimensions|int| Embedding dimensions | 64,
+| loss_mode | str |Train the model in classification or ranking (can be either classification or rank) | rank
+| rank_thres |  int | Difference of ground truth values that are larger than rank_thres would be considered as stable order.| 1
+
+
+## Output related parameters
+| params       |Type | description                  | example                   |
+|--------------|-----|------------------------------|---------------------------|
+|  embedding_name| str | Name of embedding vectors to store | "exp1"
+|  impute_list| int| List of chromosome to impute (must appear in the chrom list above)|["chr1"]
+|  minimum_distance|int| Minimum genomic distance between a pair of genomc bins to impute (bp) | 1000000
+|  maximum_distance|int|  Maximum genomic distance between a pair of genomc bins to impute (bp, -1 represents no constraint)| -1
+|  neighbor_num| int| Number of neighboring cells to incorporate when making imputation | 5
+
+## Computational resources related parameters
+| params       |Type | description                  | example                   |
+|--------------|-----|------------------------------|---------------------------|
+|  cpu_num | int| Higashi is optimized for multiprocessing. Limit the number of cores to use with this param. -1 represents use all available cpu.  |-1
+|  gpu_num | int| Higashi is optimized to utilize multiple gpus for computational efficiency. Higashi won't use all these gpus throughout the time. For co-assayed data, it would use multiple gpus in the processing step. For all data, Higashi would train and impute scHi-C on different gpus for computational efficiency. This parameters should be non negative. |8
+
+## Visualization related parameters
+| params       |Type | description                  | example                   |
+|--------------|-----|------------------------------|---------------------------|
+| UMAP_params | dict | Parameters that'll be passed to Higashi-vis. Higashi-vis will use these parameters when calculating UMAP visualization. Follow the naming convention of the package umap | {"n_neighbors": 30, "min_dist": 0.3|
+|TSNE_params | dict | Similar to UMAP_params. Follow the naming convention of tsne in sklearn | {"n_neighbors": 15}
+| random_walk | bool | Whether run linear_convolution and randomwalk-with-restart at the processing part for visualization. Code adapted from scHiCluster. Do not recommend when resolution goes higher than 100Kb. | false    
+
+# Step 2: Data processing 
+Run the following commands to process the input data.
+```bash
+cd Code
+python Process.py -c {CONFIG_PATH}
+```
+Fill in the `{CONFIG_PATH}` with the path to the configuration JSON file that you created in the step 2. This script will finish the following tasks:
+- generate a dictionary that'll map genomic bin loci to the node id.
+- extract data from the data.txt and turn that into the format of hyperedges (triplets)
+- create contact maps based on sparse scHi-C for visualization, baseline model, and generate node attributes
+- run linear convolution + random-walk-with-restart (scHiCluster) to impute the contact maps as baseline and visualization
+- **(Optional)** smooth the contact maps 
+- **(Optional)** quantile normalization
+- generate node attributes
+- **(Optional)** process co-assayed signals
+
+Before each step is executed, a message would be printed indicating the progress, which helps the debugging process.
+
+# Step 3: Train the Higashi model
+```## bash
+python main_cell.py -c {CONFIG_PATH} -s {START_STEP}
+```
+Fill in the `{CONFIG_PATH}` with the path to the configuration JSON file that you created in the step 2.
+Fill in the `{START_STEP}` with 1,2,3 which indicates the following steps:
+1. Train Higashi **without** cell-dependent GNN to force self-attention layers to capture the heterogeneity of chromatin structures
+2. Train Higashi **with** cell-dependent GNN, but with **k=0**
+3. Train Higashi **wit**h cell-dependent GNN, but with **k=`k`** in the configuration JSON
+When `{START_STEP}` is 1, the program would execute step 1,2,3 sequentially. 
