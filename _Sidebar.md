@@ -6,8 +6,9 @@
 
 # Higashi-analysis
 - Introduction
-- single cell TAD calling
-- single cell A/B compartment calling
+- Single cell TAD calling
+- Single cell A/B compartment calling
+- Visualization of analysis results
 
 # Higashi-vis
 - Introduction
