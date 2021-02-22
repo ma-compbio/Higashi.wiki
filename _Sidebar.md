@@ -20,4 +20,4 @@
 - [[Known issues]]
 - [[Change log]]
 - FAQ
-- Citing Higashi
+- [[Citing Higashi]]
