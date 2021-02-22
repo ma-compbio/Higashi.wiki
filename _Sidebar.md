@@ -1,5 +1,5 @@
 # Higashi 
-- [Introduction][Home]
+- [Introduction](Home)
 - Installation
 - File formats
 - Usage
