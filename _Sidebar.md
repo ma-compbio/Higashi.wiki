@@ -1,8 +1,8 @@
 # Higashi 
 - [Introduction](Home)
-- [Installation](Higashi Requirements)
+- [Installation](Higashi-Requirements)
 - [[File formats]]
-- [Usage](Higashi Usage)
+- [Usage](Higashi-Usage)
 
 # Higashi-analysis
 - Introduction
@@ -12,7 +12,7 @@
 
 # Higashi-vis
 - [Introduction](Higashi-vis)
-- [Usage](Higashi-vis Usage)
+- [Usage](Higashi-vis-Usage)
 
 # Tutorials
 
