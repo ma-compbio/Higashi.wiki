@@ -1,5 +1,5 @@
 # Requirements
-**Running Higashi**
+**Higashi**
 - Python (>=3.5.0, tested on 3.7.9)
 - h5py (tested on 2.10.0)
 - numpy (tested on 1.19.2)
@@ -9,10 +9,10 @@
 - scikit-learn (tested on 0.23.2)
 - tqdm (tested on 4.50.2)
 
-**Generating visualization plots (Higashi-vis)**
+**Generating visualization plots (Higashi-analysis/Higashi-vis)**
 - seaborn
 - matplotlib
-- UMAP
+- umap-learn
 
 **Interactive visualization sessions (Higashi-vis)**
 - bokeh (tested on 2.1.1)
