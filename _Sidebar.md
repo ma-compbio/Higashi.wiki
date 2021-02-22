@@ -1,8 +1,8 @@
 # Higashi 
-- [Introduction](Higashi)
-- Installation
-- File formats
-- Usage
+- [Introduction](Home)
+- [Installation](Higashi_requirements)
+- [[File formats]]
+- [Usage](Higashi_usage)
 
 # Higashi-analysis
 - Introduction
