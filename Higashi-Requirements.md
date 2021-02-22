@@ -5,17 +5,17 @@
 - numpy (tested on 1.19.2)
 - pandas (tested on 1.1.3)
 - pytorch (tested on 1.4.0)
-- fbpca (tested on 1.0.0)
+- [fbpca](https://github.com/facebookarchive/fbpca) (tested on 1.0.0)
 - scikit-learn (tested on 0.23.2)
 - tqdm (tested on 4.50.2)
 
 **Generating visualization plots (Higashi-analysis/Higashi-vis)**
 - seaborn
 - matplotlib
-- umap-learn
+- [umap-learn](https://github.com/lmcinnes/umap)
 
 **Interactive visualization sessions (Higashi-vis)**
-- bokeh (tested on 2.1.1)
+- [bokeh](https://github.com/bokeh/bokeh) (tested on 2.1.1)
 - PIL (tested on 7.2.0)
 - cachetools (tested on 4.1.1)
 
