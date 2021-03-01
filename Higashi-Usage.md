@@ -1,4 +1,4 @@
-# Step 1: Configure the running parameters
+# Step 1: Configure the parameters
 All customizable parameters are stored in a JSON config file. An example config file can be found in `config_dir/example.JSON`. The path to this JSON config file will be needed in Step 3.
 
 ## Input data related parameters
