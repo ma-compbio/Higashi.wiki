@@ -3,6 +3,7 @@
 - [Installation](Higashi-Requirements)
 - [[Input Files]]
 - [Usage](Higashi-Usage)
+ - [Step 1: Configure the running parameters](Higashi-Usage#Step 1: Configure the running parameters)
 - [[Output Files]]
 
 # Higashi-analysis
