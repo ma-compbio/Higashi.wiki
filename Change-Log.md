@@ -1,3 +1,9 @@
+# 2021-3-3
+- Feature update
+  - Include read_count / kernel density estimation / kernel density estimation local as color scheme for Higashi_vis
+  - Include local neighborhood selection function for Higashi_vis
+- Bug fix
+ - Fix the calculation of weights of the neighborhood information
 # 2021-2-22 
 - Feature update
   - Adding single cell TAD calling code
