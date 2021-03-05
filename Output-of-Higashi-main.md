@@ -1,4 +1,4 @@
-The output path, naming convention, etc., are defined in the configuration file (See details in [Usage](Higashi-Usage)).
+The output path, naming convention, etc., are defined in the configuration file (See details in ["configuration of parameters"](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-1-configure-the-running-parameters)).
 For instance, all output of Higashi is stored at the `temp_dir` of the configuration file.
 See tutorials for examples on how to use these output files.
 # Embedding vectors
