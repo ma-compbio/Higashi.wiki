@@ -8,13 +8,12 @@
    - [Configure the parameters](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-1-configure-the-running-parameters)
    - [Run Higashi processing code](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-2-data-processing)
    - [Run Higashi main program](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-3-train-the-higashi-model)
-   - [Analyze the output files](Output-Files)
-- [Outpuf files](Output-Files)
+- [Output of Higashi-main](Output-of-Higashi-main)
 
 ## Higashi-analysis
 - [[Single cell TAD calling]]
 - [[Single cell A/B compartment calling]]
-- [Analyze the output files](https://github.com/ma-compbio/Higashi/wiki/Output-Files#single-cell-tad-calling--calibration-results)
+- [Output of Higashi-analysis](Output-of-Higashi-analysis)
 
 ## Higashi-vis
 - [Introduction](Higashi-vis)
