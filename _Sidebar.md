@@ -2,14 +2,14 @@
 - [Introduction](Home)
 - [Installation](Higashi-Requirements)
 ## Higashi-main
-- [[Input Files]]
+- [Input files](Input-Files)
 - [Usage](Higashi-Usage)
    - [Prepare the input files](Input-Files)
    - [Configure the parameters](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-1-configure-the-running-parameters)
    - [Run Higashi processing code](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-2-data-processing)
    - [Run Higashi main program](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-3-train-the-higashi-model)
    - [Analyze the output files](Output-Files)
-- [[Output Files]]
+- [Outpuf files](Output-Files)
 
 ## Higashi-analysis
 - [[Single cell TAD calling]]
