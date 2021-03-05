@@ -21,9 +21,9 @@ Higashi is a computational framework for scHi-C analysis with the following feat
 
 --------------------------
 There are three major parts of Higashi:
-1. Higashi-main, which is the core part of Higashi. It takes the input sparse scHi-C dataset and produces embeddings vectors as well as imputed contact maps.
-2. Higashi-analysis, which enables multi-scale and integrative analysis of the imputed contact maps.
-3. Higashi-vis, which is the visualization tool we developed for visualizing Higashi results or general single cell chromatin structure datasets.
+- Higashi-main, which is the core part of Higashi. It takes the input sparse scHi-C dataset and produces embeddings vectors as well as imputed contact maps.
+- Higashi-analysis, which enables multi-scale and integrative analysis of the imputed contact maps.
+- Higashi-vis, which is the visualization tool we developed for visualizing Higashi results or general single cell chromatin structure datasets.
 
 --------------------------
 Follow the links below to get started:
