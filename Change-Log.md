@@ -1,7 +1,15 @@
+# 2021-3-5
+- Feature update
+  - Post processing of the Higashi-main results
+    - Merge hdf5 results from multiple process
+    - Match the distribution of contact map values between the output and the populational Hi-C
+  - Include more colormap options for Higashi-vis
+  - Include compartment calling options for Higashi-vis
+
 # 2021-3-3
 - Feature update
-  - Include read_count / kernel density estimation / kernel density estimation local as color scheme for Higashi_vis
-  - Include local neighborhood selection function for Higashi_vis
+  - Include read_count / kernel density estimation / kernel density estimation local as color scheme for Higashi-vis
+  - Include local neighborhood selection function for Higashi-vis
 - Bug fix
  - Fix the calculation of weights of the neighborhood information
 # 2021-2-22 
