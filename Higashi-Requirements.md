@@ -18,7 +18,7 @@
 - [bokeh](https://github.com/bokeh/bokeh) (tested on 2.1.1)
 - PIL (tested on 7.2.0)
 - cachetools (tested on 4.1.1)
-- cmocean (https://github.com/matplotlib/cmocean)
+- [cmocean] (https://github.com/matplotlib/cmocean)
 
 # Installation
 1. Install all the dependencies listed above
