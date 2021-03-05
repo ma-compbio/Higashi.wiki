@@ -1,6 +1,7 @@
 # Higashi 
 - [Introduction](Home)
 - [Installation](Higashi-Requirements)
+## Higashi-main
 - [[Input Files]]
 - [Usage](Higashi-Usage)
    - [Prepare the input files](Input-Files)
@@ -10,13 +11,12 @@
    - [Analyze the output files](Output-Files)
 - [[Output Files]]
 
-# Higashi-analysis
-- [Introduction](Higashi-analysis)
+## Higashi-analysis
 - [[Single cell TAD calling]]
 - [[Single cell A/B compartment calling]]
 - [Analyze the output files](https://github.com/ma-compbio/Higashi/wiki/Output-Files#single-cell-tad-calling--calibration-results)
 
-# Higashi-vis
+## Higashi-vis
 - [Introduction](Higashi-vis)
 - [Usage](Higashi-vis-Usage)
 
