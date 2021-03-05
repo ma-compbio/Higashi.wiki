@@ -1,3 +1,6 @@
+The output path, naming convention, etc., are defined in the configuration file (See details in "configuration of parameters"). For instance, all output of Higashi-analysis is stored at the `temp_dir` of the configuration file. See tutorials for examples on how to use these output files.
+
+
 # Single cell TAD calling & calibration results
 
 
