@@ -41,7 +41,7 @@ This problem can be formally defined as:
      alt="logo" width="350">
 </p>
 
-where `B_i` and `B_i^*` represent the single-cell domain boundaries before and after calibration for cell `i` and `dis()` represents the distance measurement of two boundaries.
+where `B_i` and `B*_i` represent the single-cell domain boundaries before and after calibration for cell `i` and `dis()` represents the distance measurement of two boundaries.
 Each shared boundary thus acts as an anchor point such that the variable single-cell domain boundaries associated with it can be analyzed systematically across the cell population.
 
 This problem setting shares similarities with the well-known K-means clustering.
@@ -49,7 +49,7 @@ In Higashi, we developed a new metric called ``cumulative insulation score'' to 
 This metric is calculated as the area between the insulation score curve and the horizontal line at the minimum insulation score within the given region (See Higashi manuscript for the reason to adopt this metric).
 
 
-Together, we alternate between optimizing the shared boundary set `B^*={b_k^*}` and optimizing the assignment `c_{i,j}` until convergence, i.e.,
+Together, we alternate between optimizing the shared boundary set `B*={b*_k}` and optimizing the assignment `c_{i,j}` until convergence, i.e.,
 
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/eq3.png" align="middle"
@@ -67,10 +67,11 @@ cd Code/
 python scTAD.py -c {CONFIG_PATH} -n {NEIGHBOR_FLAG} --window_ins {WINDOW1} --window_tad {WINDOW2}
 ```
 
-Fill in the `{CONFIG_PATH}` with the path to the configuration JSON file that you created when executing Higashi-main. 
-Fill in the `{NEIGHBOR_FG}` with True or False which indicates calling TADs on the imputed contact maps with or without utilizing neighboring cells' information.
-Fill in the `{WINDOW1}` with int, which represents the window size to calculate the insulation scores.
-Fill in the `{WINDOW2}` with int, which represents the window size to call the boundaries based on the insulation scores (the local minima of the insulation scores within the windows would be a potential domain boundary).
+- Fill in the `{CONFIG_PATH}` with the path to the configuration JSON file that you created when executing Higashi-main. 
+- Fill in the `{NEIGHBOR_FG}` with True or False which indicates calling TADs on the imputed contact maps with or without utilizing neighboring cells' information.
+- Fill in the `{WINDOW1}` with int, which represents the window size to calculate the insulation scores.
+- Fill in the `{WINDOW2}` with int, which represents the window size to call the boundaries based on the insulation scores (the local minima of the insulation scores within the windows would be a potential domain boundary).
 
-
+The code will calculate single cell insulation scores, call domain boundaries based on the insulation score, and calibrating the single cell TAD-like domain boundaries successively. 
+The description of the output files can be found [here](Output-of-Higashi-analysis)
 
