@@ -18,6 +18,9 @@
 ## Higashi-vis
 - [Introduction](Higashi-vis)
 - [Usage](Higashi-vis-Usage)
+  - [[Configure the Higashi-vis]]
+  - [[Launch the service]]
+  - [[Naviate the data]]
 
 # Tutorials
 
