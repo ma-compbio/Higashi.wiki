@@ -1,4 +1,4 @@
-# Launch the service
+# Configure the Higashi-vis
 To launch the visualization tool, first create a `visual_config.JSON` file under the `config_dir`. 
 The directory structure should be
 ```
@@ -17,7 +17,9 @@ The `visual_config.JSON` file has the following content:
   ]
 }
 ```
-After that, just run the following commands
+# Launch the service
+
+After configuring the parameters, just run the following commands
 ```bash
 cd Code
 bokeh serve --port={PORT} --address=0.0.0.0 --allow-websocket-origin=*:{PORT} Higashi_vis/
