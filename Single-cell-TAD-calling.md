@@ -46,7 +46,7 @@ where `B_i` and `B*_i` represent the single-cell domain boundaries before and af
 Each shared boundary thus acts as an anchor point such that the variable single-cell domain boundaries associated with it can be analyzed systematically across the cell population.
 
 This problem setting shares similarities with the well-known K-means clustering.
-In Higashi, we developed a new metric called ``cumulative insulation score'' to measure the similarity between two boundaries (as shown in panel **b** of the above illustration figure).
+In Higashi, we developed a new metric called "cumulative insulation score" to measure the similarity between two boundaries (as shown in panel **b** of the above illustration figure).
 This metric is calculated as the area between the insulation score curve and the horizontal line at the minimum insulation score within the given region (See Higashi manuscript for the reason to adopt this metric).
 
 
