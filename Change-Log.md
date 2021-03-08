@@ -13,7 +13,7 @@
 
 
 - Bug fix
- - Fix the calculation of weights of the neighborhood information
+   - Fix the calculation of weights of the neighborhood information
 # 2021-Feb
 - Feature update
   - Adding single cell TAD calling code
