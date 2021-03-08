@@ -4,9 +4,9 @@ The output path, naming convention, etc., are defined in the configuration file 
 # Single cell TAD calling & calibration results
 
 
-The single cell TAD calling and calibration results are stored with the name `scTAD.hdf5`. T
+The single cell TAD calling and calibration results are stored with the name `scTAD.hdf5` (single cell insulation scores, single cell boundaries, calibrated single cell boundaries). 
 
-his hdf5 file has a similar structure as the Cooler format.
+This hdf5 file has a similar structure as the Cooler format.
 
 
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/sctad.png" align="right"
