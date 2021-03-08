@@ -16,6 +16,7 @@ The insulation score `s` at position `x` is calculated as:
 A high insulation score indicates that the flanking regions across this genomic loci highly interact with each other, suggesting that this loci is in the middle of a TAD-like domain.
 On the contrary, a low insulation score indicates that the neighboring loci are well separated and this position is likely a domain boundary.
 Therefore, the domain boundaries are identified as the local minima of the insulation scores.
+
 **Note**: There are different definitions for ratio insulation score (inter/intra or intra/inter). Thus, in some literatures, the local maxima of the insulation profile correspond to TAD boundaries.
 
 ## Step 3: Calibrating boundaries across the population
