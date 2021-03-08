@@ -16,3 +16,31 @@ python scCompartment.py -c {CONFIG_PATH} -n {NEIGHBOR_FLAG} --calib {CALIB_FLAG}
 - Fill in the `{NEIGHBOR_FLAG}` with True or False, which indicates calling TADs on the imputed contact maps with or without utilizing neighboring cells' information.
 - Fill in the `{CALIB_FLAG}` with True or False, which indicates whether to calibrate the sign of the compartment scores.
 - Fill in the `{CALIB_FILE}` with the path to the calibration file (CG ratio, CpG density or bulk A/B compartment annotations etc.)
+
+The `{CALIB_FILE}` should have the following format (a tab-separated text file):
+
+```
+chr1	0	0.0323533
+chr1	1000000	0.033473
+chr1	2000000	0.0275663
+chr1	3000000	0.0193224
+chr1	4000000	0.012299
+chr1	5000000	0.020483
+chr1	6000000	0.017645
+chr1	8000000	0.01735
+chr1	8000000	0.016412
+```
+
+**Note**: Higashi assumes that larger values corresponds to higher likelihood for a bin being A compartments. So if the used calibration file do not follow this convention, please adapt the signals accordingly.
+
+We also provided a script called `CpG_density.py` to calculate the CpG density, which requires the genome reference fasta file (For instance, hg19.fa from UCSC genome browser). To execute the script:
+
+```bash
+cd Code
+python CpG_density.py -g {FASTA_FILE} -w {WINDOW_SIZE}
+```
+
+- Fill the `{FASTA_FILE}` with the path to the genome reference fasta file.
+- Fill the `{WINDOW_SIZE}` with the window size.
+
+The code would generate a file `cpg_density.txt` at the `Code/` folder, which can be directly used as the `{CALIB_FILE}` in the above single cell A/B compartment calling algorithm.
