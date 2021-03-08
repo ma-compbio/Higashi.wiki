@@ -1,7 +1,7 @@
 The Higashi-analysis pipeline runs on the imputed contact maps produced by Higashi-main. Please first execute Higashi-main as described [here](Higashi-Usage).
 
 # How Higashi calls single cell TAD-like domain boundaries
-## Step 1: Calculating single cell insulation score
+## Step 1: Calculating single cell insulation scores
 Higashi calls TAD-like boundaries using the insulation score based method (Crane et al., *Nature*, 2015)
 We denote the contact map as `M` and the window size as `w`.
 The insulation score `s` at position `x` is calculated as:
@@ -11,7 +11,7 @@ The insulation score `s` at position `x` is calculated as:
      alt="logo" width="350">
 </p>
 
-## Step 2: Calling boundaries based on the insulation score
+## Step 2: Calling boundaries based on the insulation scores
 
 A high insulation score indicates that the flanking regions across this genomic loci highly interact with each other, suggesting that this loci is in the middle of a TAD-like domain.
 On the contrary, a low insulation score indicates that the neighboring loci are well separated and this position is likely a domain boundary.
