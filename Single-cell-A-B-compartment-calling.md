@@ -1,6 +1,6 @@
 The Higashi-analysis pipeline runs on the imputed contact maps produced by Higashi-main. Please first execute Higashi-main as described [here](Higashi-Usage).
 
-# How Higashi calls single cell A/B compartment scores
+# How Higashi calculates single cell A/B compartment scores
 
 We designed an approach for A/B compartment score annotation based on the widely-used method proposed in Lieberman-Aiden et al., *Science*, 2009.
 In the original compartment calling method, the Hi-C contact map is normalized and transformed into a Pearson correlation matrix.
