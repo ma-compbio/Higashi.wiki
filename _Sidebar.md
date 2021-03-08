@@ -18,9 +18,9 @@
 ## Higashi-vis
 - [Introduction](Higashi-vis)
 - [Usage](Higashi-vis-Usage)
-  - [[Configure the Higashi-vis]]
-  - [[Launch the service]]
-  - [[Naviate the data]]
+  - [[Configure the Higashi-vis]](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#configure-the-higashi-vis)
+  - [[Launch the service]](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#launch-the-service)
+  - [[Navigate the analysis results]](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#navigate-the-analysis-results)
 
 # Tutorials
 
