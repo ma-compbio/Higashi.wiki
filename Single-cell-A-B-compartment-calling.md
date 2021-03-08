@@ -2,6 +2,20 @@ The Higashi-analysis pipeline runs on the imputed contact maps produced by Higas
 
 # How Higashi calls single cell A/B compartment scores
 
+We designed an approach for A/B compartment score annotation based on the widely-used method proposed in Lieberman-Aiden et al., *Science*, 2009.
+In the original compartment calling method, the Hi-C contact map is normalized and transformed into a Pearson correlation matrix.
+The sign of the first principal component (referred to as PC1 for simplicity) of this correlation matrix is then used to define A/B compartments.
+
+We developed a new method that calculates continuous single cell A/B compartment scores that are directly comparable across cells and are sensitive to reflect the subtle variability of compartment shifts.
+The first two steps, i.e., normalization and transformation into Pearson correlation matrices, remain the same for each single cell. 
+However, instead of performing PCA on each individual Pearson correlation matrix, we apply PCA once on the Pearson correlation matrix from the pooled scHi-C and save the PCA projection matrix.
+We then use this bulk projection matrix to transform the single-cell Pearson correlation matrices into continuous one dimensional vectors.
+
+<p align="center">
+<img src="https://github.com/ma-compbio/Higashi/blob/main/figs/sccp_method.png" align="middle"
+     alt="logo" width="800">
+</p>
+
 
 # Usage
 
