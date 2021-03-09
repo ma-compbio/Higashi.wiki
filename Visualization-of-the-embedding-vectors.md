@@ -71,9 +71,9 @@ When your mouse hover over elements such as the dots in the scatter plot or the 
 
 ### Drag and zoom
 
-The scatter plot in Higashi-vis supports drag and zoom-in/zoom-out. Click the zoom button to activate zoom-in/out with the mouse scroll wheel. Click the reset button for the default scale of the scatter plot.
+The scatter plot in Higashi-vis supports drag and zoom-in/zoom-out. Click the `zoom` button to activate zoom-in/out with the mouse scroll wheel. Click the `reset` button for the default scale of the scatter plot.
 
-**Note**: The reset button in the scatter plot and the `Reload` green button in the ***Control panel*** does different things. The former one only changes the scale of the scatter plot without reloading the embeddings from the disk while the latter one would reload the embeddings first. The `Reload` green button is helpful when user trying to visualize the embeddings in the middle of the training process as they are changing constantly.
+**Note**: The `reset` button in the scatter plot and the `Reload` green button in the ***Control panel*** does different things. The former one only changes the scale of the scatter plot without reloading the embeddings from the disk while the latter one would reload the embeddings first. The `Reload` green button is helpful when user trying to visualize the embeddings in the middle of the training process as they are changing constantly.
 
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/scroll.gif" align="middle"
