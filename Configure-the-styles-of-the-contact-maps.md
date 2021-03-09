@@ -4,7 +4,7 @@ In this documentation, all panels would be marked with ***Bold Italic***, any co
 
 ### Color map and value range of the contact maps
 
-Since the raw contact maps and imputed contact maps from different methods have different value scale, in Higashi-vis, we define the Vmin/Vmax based on the quantile. Specifically, when the `Vmin/Vmax(% of range)` is defined as x, Vmin = [(1-x)/2]*100 th quantile of the values, Vmax = [(1+x)/2]* 100 th quantile of the values.
+Since the raw contact maps and imputed contact maps from different methods have different value scale, in Higashi-vis, we define the Vmin/Vmax based on the quantile. Specifically, when the `Vmin/Vmax(% of range)` is defined as `x`, `Vmin = [(1-x)/2]*100` th quantile of the values, `Vmax = [(1+x)/2]*100` th quantile of the values.
 
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/map_color.gif" align="middle"
