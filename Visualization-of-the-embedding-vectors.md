@@ -1,3 +1,5 @@
+In this documentation, all panels would be marked with ***Bold Italic***, any components (buttons, sliders, menus) in the tool would be marked with `code format`. Similar as before, the file names are also marked with `code format`. 
+
 ## Visualization of the embedding vectors
 Let's first get familiar with the tools on the ***Embedding visualization panel***:
 
@@ -6,14 +8,14 @@ Let's first get familiar with the tools on the ***Embedding visualization panel*
      alt="logo" width="600">
 </p>
 
-- **Pan**: when activated, the mouse drag event would be defined as moving the coordinates.
-- **Lasso select**: when activated, the mouse drag would be defined as lasso selection of dots.
-- **Box select**: when activated, the mouse drag would be defined as box selection (rectangular shape) of dots.
-- **Zoom**: when activated, the mouse scroll wheel can be used to zoom in and zoom out of the scatter plots.
-- **Click select**: when activated, the user can click on the dots to select the dots
-- **Reset**: when clicked, the scatter plot would be restored to the default scale and range.
-- **Save figure**: when clicked, the user can save the scatterplot.
-- **Display info when hover**: when activated, when user hover the mouse over a dot, detailed information of the corresponding cell would show.
+- `Pan`: when activated, the mouse drag event would be defined as moving the coordinates.
+- `Lasso select`: when activated, the mouse drag would be defined as lasso selection of dots.
+- `Box select`: when activated, the mouse drag would be defined as box selection (rectangular shape) of dots.
+- `Zoom`: when activated, the mouse scroll wheel can be used to zoom in and zoom out of the scatter plots.
+- `Click select`: when activated, the user can click on the dots to select the dots
+- `Reset`: when clicked, the scatter plot would be restored to the default scale and range.
+- `Save figure`: when clicked, the user can save the scatterplot.
+- `Display info when hover`: when activated, when user hover the mouse over a dot, detailed information of the corresponding cell would show.
 
 ### Define X and Y axis
 
