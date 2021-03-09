@@ -24,6 +24,7 @@
     - [[Visualization of the embedding vectors]]
     - [[Synchronized navigation of single cell contact maps]]
     - [[Configure the styles of the contact maps]]
+    - [[Other components]]
 
 # Tutorials
 
