@@ -27,6 +27,8 @@ In this documentation, all panels would be marked with ***Bold Italic***, any co
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/map_cmap.gif" align="middle"
      alt="logo" width="1200">
 </p>
+
+
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/map_dis.gif" align="middle"
      alt="logo" width="1200">
@@ -36,10 +38,6 @@ In this documentation, all panels would be marked with ***Bold Italic***, any co
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/map_range.gif" align="middle"
      alt="logo" width="1200">
 </p>
-
-
-
-
 
 
 <p align="center">
