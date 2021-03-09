@@ -38,6 +38,11 @@ For scHi-C datasets with a large number of cells, PCA might not be the appropria
 
 Use the `color scheme` dropdown menu to decide how to color the scatter plot. Higashi-vis automatically assumes information stored at the `label_info.pickle` file that you defined as a part of the input dataset as potential coloring schemes. Higashi-vis supports both discrete and continuous color schemes. When selecting a specific color scheme, not only will the scatter plot be colored correspondingly, the statistics panel would also visualizes barplot of the distribution of the labels. When the color scheme is continuous, the statistics panel would visualizes a histogram of the distribution instead.
 
+In Higashi-vis, besides the label information provided in the `label_info.pickle`, it also provides three extra coloring scheme.
+- kde: log pdf value from kernel density estimation
+- kde_ratio: log difference of pdf from kernel density estimation with different kernel bandwidth (which can be regarded as local density)
+- read_count: log count of the read counts
+
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/choosing_color.gif" align="middle"
      alt="logo" width="1200">
