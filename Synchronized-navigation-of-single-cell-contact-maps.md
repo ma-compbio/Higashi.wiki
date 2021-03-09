@@ -18,43 +18,63 @@ A quick review of the available tools on the embedding visualization panel:
 
 One of the key function of Higashi-vis is integrative navigation of single cell contact maps and embedding vectors. Specifically, when select one or multiple dots in the scatter plot, the corresponding (pooled) single cell contact maps would be visualized in the contact maps visualization panel. 
 Both raw and imputed contact maps would be visualized for making comparisons.
+
+Selecting the cells of interest and inspect the corresponding contact maps is key to the single cell Hi-C analysis.
+In Higashi-vis, we provided multiple ways of selecting cells which are user-friendly and intuitional.
+
 ### Select the cell(s) via click on the dot(s)
+The most straightforward way of selecting a cell is by clicking the corresponding dot(s) in the scatter plot.
+Notably, when selecting a single cell, the selected cell will be colored as red in the scatter plot, the neighboring cells that help with the imputation will be colored as orange, and the rest cells will be colored as blue.
+
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/click.gif" align="middle"
      alt="logo" width="1200">
 </p>
 
 ### Select a specific cell via index
+When the user have a specific cell in mind that want to inspect, please use the `cell selector` slider to select the cell based on the index.
+The cell index is defined in the `data.txt`, which is part of the input.
+
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/slide.gif" align="middle"
      alt="logo" width="1200">
 </p>
 
 ### Select cells via lasso selection tool
+To select a group of cells, one can use the lasso selection tool. Notably, when multiple cells are selected. The distribution of the label information used as color scheme within the selected group of cells will be highlighted in the statistics visualization panel. When hovering over the highlighted bars, the count information would be displayed. 
+
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/lasso.gif" align="middle"
      alt="logo" width="1200">
 </p>
 
 ### Select cells via box selection tool
+Besides lasso selection tool, box selection tool can also be used for selecting a group of cells.
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/box.gif" align="middle"
      alt="logo" width="1200">
 </p>
 
 ### Select cells that share the same label
+Higashi also allows users to select a group of cells that share the same label. Specifically, when clicking on a bar in the statistics visualization panel, cells that have this label would all be selected.
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/bar.gif" align="middle"
      alt="logo" width="1200">
 </p>
 
 ### Select a local cell neighborhood by click
+For datasets with lower coverage, sometimes it is valuable to inspect contact maps at a pseudo-cell level. The local neighborhood selection function allows automatically generation of pseudo-cell. One should first define the size of the pseudo-cell with the `local selection number` slider. After that, by clicking a cell, it's k-nearest cells would all be selected. 
+
+**Note**: this function only works when the user clicks on one single dot. Sometimes when dots are overlapping with each other, it is possible that one click selects multiple cells which would not trigger the local selection function. To fix that, one can either use smaller dot size with the `scatter size` slider or zoom in on the scatter plot, etc.
+
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/click_local.gif" align="middle"
      alt="logo" width="1200">
 </p>
 
 ### Select a local cell neighborhood by index
+Similar to selecting a local cell neighborhood by click. The only difference is instead of clicking on one cell, here, one can select a cell with its local neighborhood by cell index with the `cell selector` slider.
+
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/slider_local.gif" align="middle"
      alt="logo" width="1200">
