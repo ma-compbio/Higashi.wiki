@@ -20,7 +20,7 @@
 - [Usage](Higashi-vis-Usage)
   - [Configure the Higashi-vis](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#configure-the-higashi-vis)
   - [Launch the service](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#launch-the-service)
-  - [Navigate the analysis results](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#navigate-the-analysis-results)
+  - [[Navigate the analysis results]]
 
 # Tutorials
 
