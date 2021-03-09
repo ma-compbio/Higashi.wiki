@@ -63,9 +63,9 @@ Higashi also allows users to select a group of cells that share the same label. 
 </p>
 
 ### Select a local cell neighborhood by click
-For datasets with lower coverage, sometimes it is valuable to inspect contact maps at a pseudo-cell level. The local neighborhood selection function allows automatically generation of pseudo-cell. One should first define the size of the pseudo-cell with the `local selection number` slider. After that, by clicking a cell, it's k-nearest cells would all be selected. 
+For datasets with lower coverage, sometimes it is valuable to inspect contact maps at a pseudo-cell level. The local neighborhood selection function allows automatically generation of pseudo-cell. One should first define the size of the pseudo-cell with the `local selection number` slider. After that, by clicking a cell, it's k-nearest cells in the visualized scatter plot would all be selected. 
 
-**Note**: this function only works when the user clicks on one single dot. Sometimes when dots are overlapping with each other, it is possible that one click selects multiple cells which would not trigger the local selection function. To fix that, one can either use smaller dot size with the `scatter size` slider or zoom in on the scatter plot, etc.
+**Note**: this function only works when the user clicks on one single dot. Sometimes when dots are overlapping with each other, it is possible that one click selects multiple cells which would not trigger the local selection function. To fix that, one can either use smaller dot size with the `scatter size` slider or zoom in on the scatter plot, etc. Moreover, the k-nearest-neighbors are defined in the 2-dimensional space, so it's sensitive to the choice of the visualization method.
 
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/click_local.gif" align="middle"
