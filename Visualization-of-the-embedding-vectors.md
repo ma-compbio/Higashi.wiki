@@ -1,5 +1,5 @@
 ## Visualization of the embedding vectors
-Let's first get familiar with the tools on the embedding visualization panel:
+Let's first get familiar with the tools on the ***Embedding visualization panel***:
 
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/scatter_plot_tools_annotated.png" align="middle"
@@ -36,7 +36,7 @@ For scHi-C datasets with a large number of cells, PCA might not be the appropria
 
 ### Change the color of the scatter plot
 
-Use the `color scheme` dropdown menu to decide how to color the scatter plot. Higashi-vis automatically assumes information stored at the `label_info.pickle` file that you defined as a part of the input dataset as potential coloring schemes. Higashi-vis supports both discrete and continuous color schemes. When selecting a specific color scheme, not only will the scatter plot be colored correspondingly, the statistics panel would also visualizes barplot of the distribution of the labels. When the color scheme is continuous, the statistics panel would visualizes a histogram of the distribution instead.
+Use the `color scheme` dropdown menu to decide how to color the scatter plot. Higashi-vis automatically assumes information stored at the `label_info.pickle` file that you defined as a part of the input dataset as potential coloring schemes. Higashi-vis supports both discrete and continuous color schemes. When selecting a specific color scheme, not only will the scatter plot be colored correspondingly, the ***Statistics visualization panel*** would also visualizes barplot of the distribution of the labels. When the color scheme is continuous, the ***Statistics visualization panel*** would visualizes a histogram of the distribution instead.
 
 In Higashi-vis, besides the label information provided in the `label_info.pickle`, it also provides three extra coloring scheme.
 - kde: log pdf value from kernel density estimation
@@ -60,7 +60,7 @@ Use the `scatter size` slider to choose the size of the dots in the scatter plot
 
 ### Hover for more information
 
-When your mouse hover over elements such as the dots in the scatter plot or the bar in the statistics panel, more detailed information such as the cell index, how many cells are there for a specific group would be displayed.
+When your mouse hover over elements such as the dots in the scatter plot or the bar in the ***Statistics visualization panel***, more detailed information such as the cell index, how many cells are there for a specific group would be displayed.
 
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/hover.gif" align="middle"
@@ -71,7 +71,7 @@ When your mouse hover over elements such as the dots in the scatter plot or the 
 
 The scatter plot in Higashi-vis supports drag and zoom-in/zoom-out. Click the zoom button to activate zoom-in/out with the mouse scroll wheel. Click the reset button for the default scale of the scatter plot.
 
-**Note**: The reset button in the scatter plot and the `Reload` green button in the control panel does different things. The former one only changes the scale of the scatter plot without reloading the embeddings from the disk while the latter one would reload the embeddings first. The `Reload` green button is helpful when user trying to visualize the embeddings in the middle of the training process as they are changing constantly.
+**Note**: The reset button in the scatter plot and the `Reload` green button in the ***Control panel*** does different things. The former one only changes the scale of the scatter plot without reloading the embeddings from the disk while the latter one would reload the embeddings first. The `Reload` green button is helpful when user trying to visualize the embeddings in the middle of the training process as they are changing constantly.
 
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/scroll.gif" align="middle"
