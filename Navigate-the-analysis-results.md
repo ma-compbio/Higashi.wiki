@@ -1,4 +1,7 @@
-# Visualization of the embedding vectors
+# Navigate the analysis results
+There are part of the Higashi-vis.
+
+## Visualization of the embedding vectors
 
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/pca_dim.gif" align="middle"
