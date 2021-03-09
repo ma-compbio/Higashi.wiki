@@ -21,6 +21,9 @@
   - [Configure the Higashi-vis](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#configure-the-higashi-vis)
   - [Launch the service](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#launch-the-service)
   - [[Navigate the analysis results]]
+    - Visualization of the embedding vectors
+    - Synchronized navigation of single cell contact maps
+    - Changing styles of the contact maps
 
 # Tutorials
 
