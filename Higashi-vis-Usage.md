@@ -36,4 +36,6 @@ If you see the following interface, you have successfully launched the visualiza
 
 # Navigate the analysis results
 
-(in progress)
+See [here](Navigate-the-analysis-results) for details.
+
+**Warnings:** There are a lot of gifs for detailed instructions. It could take some time to load the whole page depending on the network you are using. Also, the size of the gifs are not friendly for mobile user. Please browse the page on devices with large screens.
