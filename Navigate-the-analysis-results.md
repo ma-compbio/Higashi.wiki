@@ -19,4 +19,4 @@ Now, let's start to use Higashi-vis! The tutorial would include the following co
 - [[Synchronized navigation of single cell contact maps]]
 - [[Configure the styles of the contact maps]]
 
-If you feel any part of the Higashi-vis is not clearly explained or any suggestions in general, feel free to raise an issue in the github repo.
+If you feel any part of the Higashi-vis is not clearly explained or any suggestions in general, feel free to raise an issue in the Github repo.
