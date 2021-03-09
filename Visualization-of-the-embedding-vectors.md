@@ -1,0 +1,59 @@
+## Visualization of the embedding vectors
+
+### Define X and Y axis
+
+By default, Higashi-vis uses the first two principal components (referred to as PC1 and PC2) to visualize the embeddings. However, in some cases, PC1 largely corresponds to read depths, batch effects or even outliers. Thus, one can use the `x-axis/y-axis` dropdown menu to choose the definition of x/y axis to be the third principal components.
+
+**Note**: when using visualization methods such as TSNE/UMAP, if both x and y axis is defined as 1 or 2, the embeddings will be projected to a 2-dimensional space. If any of x or y axis is defined as 3, the embeddings will be projected to a 3-dimensional space, and the selected dimensions will be visualized in the scatter plot.
+
+<p align="center">
+<img src="https://github.com/ma-compbio/Higashi/blob/main/figs/pca_dim.gif" align="middle"
+     alt="logo" width="1200">
+</p>
+
+### Choose visualization method
+For scHi-C datasets with a large number of cells, PCA might not be the appropriate way to visualize the embeddings. In Higashi-vis, one can choose to use TSNE, UMAP and a lot of visualization methods that are commonly used for visualizing single cell datasets. Use the dropout down menu `Vis method` to choose the appropriate visualization method.
+
+<p align="center">
+<img src="https://github.com/ma-compbio/Higashi/blob/main/figs/use_umap.gif" align="middle"
+     alt="logo" width="1200">
+</p>
+
+### Change the color of the scatter plot
+
+Use the `color scheme` dropdown menu to decide how to color the scatter plot. Higashi-vis automatically assumes information stored at the `label_info.pickle` file that you defined as a part of the input dataset as potential coloring schemes. Higashi-vis supports both discrete and continuous color schemes. When selecting a specific color scheme, not only will the scatter plot be colored correspondingly, the statistics panel would also visualizes barplot of the distribution of the labels. When the color scheme is continuous, the statistics panel would visualizes a histogram of the distribution instead.
+
+<p align="center">
+<img src="https://github.com/ma-compbio/Higashi/blob/main/figs/choosing_color.gif" align="middle"
+     alt="logo" width="1200">
+</p>
+
+### Change the size of the scatter plot
+
+Use the `scatter size` slider to choose the size of the dots in the scatter plot
+
+<p align="center">
+<img src="https://github.com/ma-compbio/Higashi/blob/main/figs/change_size.gif" align="middle"
+     alt="logo" width="1200">
+</p>
+
+
+### Hover for more information
+
+When your mouse hover over elements such as the dots in the scatter plot or the bar in the statistics panel, more detailed information such as the cell index, how many cells are there for a specific group would be displayed.
+
+<p align="center">
+<img src="https://github.com/ma-compbio/Higashi/blob/main/figs/hover.gif" align="middle"
+     alt="logo" width="1200">
+</p>
+
+### Drag and zoom
+
+The scatter plot in Higashi-vis supports drag and zoom-in/zoom-out. Click the zoom button to activate zoom-in/out with the mouse scroll wheel. Click the reset button for the default scale of the scatter plot.
+
+**Note**: The reset button in the scatter plot and the `Reload` green button in the control panel does different things. The former one only changes the scale of the scatter plot without reloading the embeddings from the disk while the latter one would reload the embeddings first. The `Reload` green button is helpful when user trying to visualize the embeddings in the middle of the training process as they are changing constantly.
+
+<p align="center">
+<img src="https://github.com/ma-compbio/Higashi/blob/main/figs/scroll.gif" align="middle"
+     alt="logo" width="1200">
+</p>
