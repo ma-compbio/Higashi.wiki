@@ -1,4 +1,6 @@
 # Navigate the analysis results
+In this documentation, all panels would be marked with ***Bold Italic***, any components (buttons, sliders, menus) in the tool would be marked with `code format`.
+
 There are five components of the Higashi-vis tool:
 
 1. ***Contact maps visualization panel***, which visualizes contact maps of selected single cell(s)
