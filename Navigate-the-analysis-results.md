@@ -1,11 +1,11 @@
 # Navigate the analysis results
 There are five components of the Higashi-vis tool:
 
-1. **Contact maps visualization panel**, which visualizes contact maps of selected single cell(s)
-2. **Embedding visualization panel**, which visualizes the embedding vectors with various visualization method (e.g. PCA, UMAP, TSNE, etc.) and provided color scheme (e.g. cell types, batch id, etc.)
-3. **Control panel**, which controls data selection, visualization method, visualization style, etc.
-4. **Information display panel**, which provides feedbacks from the Higashi-vis server. Usually a message would be displayed before and after a time-consuming step (e.g. UMAP) to ensure the user that the visualization session is not frozen but rather waiting for the computation to finish.
-5. **Statistics visualization panel**, which visualizes statistics of the total cell population and selected cell population. The variable it visualizes is synchronized with the color of the scatter plot.
+1. ***Contact maps visualization panel***, which visualizes contact maps of selected single cell(s)
+2. ***Embedding visualization panel***, which visualizes the embedding vectors with various visualization method (e.g. PCA, UMAP, TSNE, etc.) and provided color scheme (e.g. cell types, batch id, etc.)
+3. ***Control panel***, which controls data selection, visualization method, visualization style, etc.
+4. ***Information display panel***, which provides feedbacks from the Higashi-vis server. Usually a message would be displayed before and after a time-consuming step (e.g. UMAP) to ensure the user that the visualization session is not frozen but rather waiting for the computation to finish.
+5. ***Statistics visualization panel***, which visualizes statistics of the total cell population and selected cell population. The variable it visualizes is synchronized with the color of the scatter plot.
 
 
 <p align="center">
