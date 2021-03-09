@@ -16,7 +16,6 @@
 - [Output of Higashi-analysis](Output-of-Higashi-analysis)
 
 ## Higashi-vis
-- [Introduction](Higashi-vis)
 - [Usage](Higashi-vis-Usage)
   - [Configure the Higashi-vis](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#configure-the-higashi-vis)
   - [Launch the service](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#launch-the-service)
