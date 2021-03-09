@@ -1,22 +1,22 @@
+In this documentation, all panels would be marked with ***Bold Italic***, any components (buttons, sliders, menus) in the tool would be marked with `code format`. Similar as before, the file names are also marked with `code format`. 
+
 ## Synchronized navigation of single cell contact maps
-A quick review of the available tools on the embedding visualization panel:
+A quick review of the available tools on the ***Embedding visualization panel***:
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/scatter_plot_tools_annotated.png" align="middle"
      alt="logo" width="600">
 </p>
 
+- `Pan`: when activated, the mouse drag event would be defined as moving the coordinates.
+- `Lasso select`: when activated, the mouse drag would be defined as lasso selection of dots.
+- `Box select`: when activated, the mouse drag would be defined as box selection (rectangular shape) of dots.
+- `Zoom`: when activated, the mouse scroll wheel can be used to zoom in and zoom out of the scatter plots.
+- `Click select`: when activated, the user can click on the dots to select the dots
+- `Reset`: when clicked, the scatter plot would be restored to the default scale and range.
+- `Save figure`: when clicked, the user can save the scatterplot.
+- `Display info when hover`: when activated, when user hover the mouse over a dot, detailed information of the corresponding cell would show.
 
-
-- **Pan**: when activated, the mouse drag event would be defined as moving the coordinates.
-- **Lasso select**: when activated, the mouse drag would be defined as lasso selection of dots.
-- **Box select**: when activated, the mouse drag would be defined as box selection (rectangular shape) of dots.
-- **Zoom**: when activated, the mouse scroll wheel can be used to zoom in and zoom out of the scatter plots.
-- **Click select**: when activated, the user can click on the dots to select the dots
-- **Reset**: when clicked, the scatter plot would be restored to the default scale and range.
-- **Save figure**: when clicked, the user can save the scatterplot.
-- **Display info when hover**: when activated, when user hover the mouse over a dot, detailed information of the corresponding cell would show.
-
-One of the key function of Higashi-vis is integrative navigation of single cell contact maps and embedding vectors. Specifically, when select one or multiple dots in the scatter plot, the corresponding (pooled) single cell contact maps would be visualized in the contact maps visualization panel. 
+One of the key function of Higashi-vis is integrative navigation of single cell contact maps and embedding vectors. Specifically, when select one or multiple dots in the scatter plot, the corresponding (pooled) single cell contact maps would be visualized in the ***Contact maps visualization panel***. 
 Both raw and imputed contact maps would be visualized for making comparisons.
 
 Selecting the cells of interest and inspect the corresponding contact maps is key to the single cell Hi-C analysis.
@@ -41,7 +41,7 @@ The cell index is defined in the `data.txt`, which is part of the input.
 </p>
 
 ### Select cells via lasso selection tool
-To select a group of cells, one can use the lasso selection tool. Notably, when multiple cells are selected. The distribution of the label information used as color scheme within the selected group of cells will be highlighted in the statistics visualization panel. When hovering over the highlighted bars, the count information would be displayed. 
+To select a group of cells, one can use the lasso selection tool. Notably, when multiple cells are selected. The distribution of the label information used as color scheme within the selected group of cells will be highlighted in the ***Statistics visualization panel***. When hovering over the highlighted bars, the count information would be displayed. 
 
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/lasso.gif" align="middle"
@@ -56,7 +56,7 @@ Besides lasso selection tool, box selection tool can also be used for selecting 
 </p>
 
 ### Select cells that share the same label
-Higashi also allows users to select a group of cells that share the same label. Specifically, when clicking on a bar in the statistics visualization panel, cells that have this label would all be selected.
+Higashi also allows users to select a group of cells that share the same label. Specifically, when clicking on a bar in the ***Statistics visualization panel***, cells that have this label would all be selected.
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/bar.gif" align="middle"
      alt="logo" width="1200">
