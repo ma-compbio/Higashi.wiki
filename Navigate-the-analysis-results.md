@@ -1,5 +1,5 @@
 # Navigate the analysis results
-In this documentation, all panels would be marked with ***Bold Italic***, any components (buttons, sliders, menus) in the tool would be marked with `code format`.
+In this documentation, all panels would be marked with ***Bold Italic***, any components (buttons, sliders, menus) in the tool would be marked with `code format`. Similar as before, the file names are also marked with `code format`. 
 
 There are five components of the Higashi-vis tool:
 
