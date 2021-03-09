@@ -22,7 +22,7 @@ Both raw and imputed contact maps would be visualized for making comparisons.
 Selecting the cells of interest and inspect the corresponding contact maps is key to the single cell Hi-C analysis.
 In Higashi-vis, we provided multiple ways of selecting cells which are user-friendly and intuitional.
 
-### Select the cell(s) via click on the dot(s)
+### Select the cell(s) by clicking on the dot(s)
 The most straightforward way of selecting a cell is by clicking the corresponding dot(s) in the scatter plot.
 Notably, when selecting a single cell, the selected cell will be colored as red in the scatter plot, the neighboring cells that help with the imputation will be colored as orange, and the rest cells will be colored as blue.
 
@@ -31,7 +31,7 @@ Notably, when selecting a single cell, the selected cell will be colored as red 
      alt="logo" width="1200">
 </p>
 
-### Select a specific cell via index
+### Select a specific cell with index
 When the user have a specific cell in mind that want to inspect, please use the `cell selector` slider to select the cell based on the index.
 The cell index is defined in the `data.txt`, which is part of the input.
 
@@ -40,7 +40,7 @@ The cell index is defined in the `data.txt`, which is part of the input.
      alt="logo" width="1200">
 </p>
 
-### Select cells via lasso selection tool
+### Select cells with lasso selection tool
 To select a group of cells, one can use the lasso selection tool. Notably, when multiple cells are selected. The distribution of the label information used as color scheme within the selected group of cells will be highlighted in the ***Statistics visualization panel***. When hovering over the highlighted bars, the count information would be displayed. 
 
 <p align="center">
@@ -48,7 +48,7 @@ To select a group of cells, one can use the lasso selection tool. Notably, when 
      alt="logo" width="1200">
 </p>
 
-### Select cells via box selection tool
+### Select cells with box selection tool
 Besides lasso selection tool, box selection tool can also be used for selecting a group of cells.
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/box.gif" align="middle"
