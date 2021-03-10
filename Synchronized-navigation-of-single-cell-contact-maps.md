@@ -33,7 +33,7 @@ Notably, when selecting a single cell, the selected cell will be colored red in 
 
 ### Select a specific cell with index
 When the user has a specific cell in mind that wants to inspect, please use the `cell selector` slider to select the cell based on the index.
-The `Previous` and `Next` buttons right above the `cell selector` slider could be used to fine-tune the selection of a specific cell
+The `Previous` and `Next` buttons right above the `cell selector` slider could be used to fine-tune the selection of a specific cell.
 The cell index is defined in the `data.txt`, which is part of the input.
 
 <p align="center">
