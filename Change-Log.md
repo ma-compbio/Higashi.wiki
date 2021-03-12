@@ -3,7 +3,7 @@
   - Runtime and memory optimization for processing structured dataframe.
   - add options for not imputing
 
-# 2021-Mar
+# 2021-03-05
 - Feature update
   - Post processing of the Higashi-main results
     - Merge hdf5 results from multiple process
