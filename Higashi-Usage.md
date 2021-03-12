@@ -7,6 +7,7 @@ All customizable parameters are stored in a JSON config file. An example config 
 |--------------|-----|------------------------------|---------------------------|
 | config_name| str| Name of this configuration, will be used in visualization tool |"sn-m3C-seq-with_meth"
 |  data_dir| str| Directory where the data are stored | "/sn-m3C-seq"
+|   structured | bool | Whether the data.txt file is structured (interaction pairs of a cell i is successive in the dataframe not randomly placed). If the data.txt is organized before, it could save a lot of memory and time for processing | true
 |  temp_dir| str| Directory where the temporary files will be stored. An empty folder will be created if it doesn't exists. | "../Temp/sn-m3C_1Mb"
 |  genome_reference_path| str| Path of the genome reference file from USCS  Genome Browser, will be usde to generate bin nodes | "../hg19.chrom.sizes.txt"
 |  cytoband_path| str|Path of the cytoband reference file from USCS Genome Browser, will be used to remove centromere regions | "../cytoBand_hg19.txt"
@@ -34,6 +35,9 @@ All customizable parameters are stored in a JSON config file. An example config 
 |  minimum_distance|int| Minimum genomic distance between a pair of genomc bins to impute (bp) | 1000000
 |  maximum_distance|int|  Maximum genomic distance between a pair of genomc bins to impute (bp, -1 represents no constraint)| -1
 |  neighbor_num| int| Number of neighboring cells to incorporate when making imputation | 5
+| impute_no_nbr | bool | Whether to impute the contact maps without borrowing neighbor information | true
+| impute_with_nbr | bool | Whether to impute the contact maps with neighbor information borrowed | true
+
 
 ## Computational resources related parameters
 | params       |Type | description                  | example                   |
