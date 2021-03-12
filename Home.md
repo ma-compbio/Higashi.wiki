@@ -35,4 +35,4 @@ Follow the links below to get started:
 - [Usage of Higashi-vis](Higashi-vis-Usage)
 --------------------------
 
-Higashi is constantly updating, see [change log](Change-Log) for the updating history
+Higashi is constantly being updated, see [change log](Change-Log) for the updating history
