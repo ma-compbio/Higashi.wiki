@@ -14,6 +14,7 @@ All customizable parameters are stored in a JSON config file. An example config 
 |  coassay| bool | Using co-assayed signals or not | true
 |  coassay_signal| str| Name of the co-assayed signals in the hdf5 file to use (can be empy) | "meth_cg-100kb-cg_rate"
 |  batch_id  | str | Optional. The name of the batch id information stored in `label_info.pickle`. The corresponding information would be used to remove batch effects | "batch id"
+| library_id | str | Optional. Similar to the batch_id. The difference is that, batch_id assumes the cell type composition of different batches are similar, while library_id don't have that assumption.
 
 ## Training process related parameters
 | params       |Type | description                  | example                   |
