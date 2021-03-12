@@ -1,6 +1,6 @@
 # 2021-03-12
 - Feature update
-  - Runtime and memory optimization for processing structured dataframe.
+  - Runtime and memory optimization for processing structured dataframe (with multiprocessing support).
   - Add options for not imputing
 
 # 2021-03-05
