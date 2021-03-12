@@ -33,3 +33,6 @@ Follow the links below to get started:
 - [[Single cell TAD calling]]
 - [[Single cell A/B compartment calling]]
 - [Usage of Higashi-vis](Higashi-vis-Usage)
+--------------------------
+
+Higashi is constantly updating, see [change log](Change-Log) for the updating history
