@@ -20,8 +20,8 @@ All customizable parameters are stored in a JSON config file. An example config 
 | params       |Type | description                  | example                   |
 |--------------|-----|------------------------------|---------------------------|
 |  chrom_list| str| List of chromosomes to train the model on. The name convention should be the same as the data.txt and the genome_reference file | ["chr1", "chr2","chr3","chr4","chr5"]
-|  resolution|int| Resolution for training and imputation. | 1000000
-|  resolution_cell|int| Resolution for generate attributes of the cell nodes. Recommend to use 1Mb or 500Kb for computational efficiency. | 1000000
+|  resolution|int| Resolution for imputation. | 1000000
+|  resolution_cell|int| Resolution for generate attributes of the cell nodes. Recommend to use 1Mb (data with lower coverage per cell) or 500Kb (data with higher coverage per cell). | 1000000
 |  local_transfer_range| int| Number of neighboring bins in 1D genomic distance to consider during imputation (similar to the window size of linear convolution) | 1
 |  dimensions|int| Embedding dimensions | 64,
 | loss_mode | str |Train the model in classification or ranking (can be either classification or rank) | rank
