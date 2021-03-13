@@ -24,7 +24,7 @@
 1. Install all the dependencies listed above
 2. `git clone https://github.com/ma-compbio/Higashi/`
 3. Run Higashi. Quick start:
-  1. [[Input Files]]
-  2. [[Higashi Usage]]
-  3. [[Output of Higashi main]]
+    - [[Input Files]]
+    - [[Higashi Usage]]
+    - [[Output of Higashi main]]
 
