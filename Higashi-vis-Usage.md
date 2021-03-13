@@ -39,7 +39,7 @@ Finally, open a browser and go to `{IP}:{PORT}/Higashi_vis`. If you are running 
 Notably, the server itself should allow the accession of this `{PORT}`.
 If you see the following interface, you have successfully launched the visualization tool.
 
-**Note**: Higashi-vis will be updated with more features. So the interface could change frequently. Please raise an issue with questions and suggestions about Higashi-vis.
+**Note**: Higashi-vis will be updated with more features. So the interface could change frequently. Please raise an issue if you have any questions and suggestions about Higashi-vis.
 
 ![figs/screen.png](https://github.com/ma-compbio/Higashi/blob/main/figs/screen1.png)
 
