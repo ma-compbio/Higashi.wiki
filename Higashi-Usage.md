@@ -88,4 +88,5 @@ Fill in the `{START_STEP}` with 1,2,3 which indicates the following steps:
 3. Train Higashi **wit**h cell-dependent GNN, but with **k=`k`** in the configuration JSON
 
 When `{START_STEP}` is 1, the program would execute step 1,2,3 sequentially. When `{START_STEP}` is 2, the program would execute step 2,3 sequentially...
+
 Higashi saves parameters of the model and embeddings every 5 epochs, the user the can check if the embeddings look good in the process. More instance, the user is not sure how many epochs would Higashi converges on their new dataset and set the `embedding_epoch` as 120 just to be on the safe side. During the training process, the user find that the embeddings converge at around epoch 58. He/she doesn't have to wait until the model converges at 120. Instead, just wait till the model finished the 60 epoch (as the model saves parameter every 5 epochs), and interrupt the Higashi program. Then restart Higashi with the option `-s 2` to load pre-trained model and skip the first embedding generation training stage.
