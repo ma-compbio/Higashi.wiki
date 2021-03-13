@@ -16,7 +16,7 @@ All customizable parameters are stored in a JSON config file. An example config 
 |  batch_id  | str | Optional. The name of the batch id information stored in `label_info.pickle`. The corresponding information would be used to remove batch effects | "batch id"
 | library_id  |str |Optional. Similar to the batch_id. The difference is that, batch_id assumes the cell type composition of different batches are similar, while library_id don't have that assumption. (Such as Ramani et al. and 4DN sci-Hi-C) | "batch id"
 
-**Note**: It is recommended to check if there are strong batch effects in the dataset in the first place before using the batch effects removal function of Higashi.
+**Note**: It is recommended to check if there are strong batch effects in the dataset in the first place before using the batch effects removal function of Higashi. 
 
 ## Training process related parameters
 | params       |Type | description                  | example                   |
