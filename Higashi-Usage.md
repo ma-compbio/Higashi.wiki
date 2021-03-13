@@ -28,7 +28,10 @@ All customizable parameters are stored in a JSON config file. An example config 
 |  dimensions|int| Embedding dimensions | 64,
 | loss_mode | str |Train the model in classification or ranking (can be either classification or rank) | rank
 | rank_thres |  int | Difference of ground truth values that are larger than rank_thres would be considered as stable order.| 1
-
+| embedding_epoch | int | Number of epochs to train to generate embeddings. When this parameters is not included, Higashi program would train 60 epochs in this period as default. | 60
+| no_nbr_epoch | int |Number of epochs to train Higashi without neighbor information. When this parameters is not included, Higashi program would train 45 epochs in this period as default. | 45
+| with_nbr_epoch | int | Number of epochs to train Higashi with neighbor information used. When this parameters is not included, Higashi program would train 30 epochs in this period as default. | 30
+**Note**: It takes different number of epochs for Higashi to converge on different datasets. All datasets we tested in the paper takes less than 60 epochs. Also, Higashi saves trained embeddings every epoch (the location can be found [here](https://github.com/ma-compbio/Higashi/wiki/Output-of-Higashi-main)). When you see that the embeddings give satisfying results, feel free the stop the Higashi program. And then start it again with the option `-s 2` (See detailed explanation of this option in [Step 3](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-3-train-the-higashi-model)). Higashi would load the trained model from last time and continue training to save time.  
 
 ## Output related parameters
 | params       |Type | description                  | example                   |
