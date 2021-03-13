@@ -1,10 +1,12 @@
-# 2021-03-12
+# 2021-03-13
 - Feature update
   - Runtime and memory optimization for processing structured dataframe (with multiprocessing support).
   - Add options for not imputing
 - Bug fix
   - Previous version has an error that when the `data.txt` include a chromosome that is not included in the chrom_list, the interactions of that chromosome would be randomly included.
-
+  - Previous version used wrong version of code for batch effects removal.
+  - Accidentally include batch effects related factors in the imputation scheme.
+ 
 # 2021-03-05
 - Feature update
   - Post processing of the Higashi-main results
