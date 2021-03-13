@@ -20,10 +20,10 @@
 - [Configure the Higashi-vis](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#configure-the-higashi-vis)
 - [Launch the service](https://github.com/ma-compbio/Higashi/wiki/Higashi-vis-Usage#launch-the-service)
 - [[Navigate the analysis results]]
-  - [[Select the dataset to visualize]]
-  - [[Visualization of the embedding vectors]]
-  - [[Synchronized navigation of single cell contact maps]]
-  - [[Configure the styles of the contact maps]]
+  - [[Dataset selection]]
+  - [[Embeddings visualization]]
+  - [[Synchronized navigation of contact maps]]
+  - [[Contact map style configuration]]
   - [[Other components]]
 
 # Tutorials
