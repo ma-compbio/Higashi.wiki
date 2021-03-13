@@ -10,7 +10,7 @@ Let's first get familiar with the tools on the ***Embedding visualization panel*
 
 - `Pan`: when activated, the mouse drag operation would be defined as moving the coordinates.
 - `Lasso select`: when activated, the mouse drag operation would be defined as the lasso selection of dots.
-- `Box select`: when activated, the mouse drag woperation ould be defined as box selection (rectangular shape) of dots.
+- `Box select`: when activated, the mouse drag operation would be defined as box selection (rectangular shape) of dots.
 - `Zoom`: when activated, the mouse scroll wheel can be used to zoom in and zoom out of the scatter plots.
 - `Click select`: when activated, the user can click on the dots to select the dots
 - `Reset`: when clicked, the scatter plot would be restored to the default scale and range.
