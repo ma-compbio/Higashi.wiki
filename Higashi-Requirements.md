@@ -17,8 +17,8 @@
 **Interactive visualization sessions (Higashi-vis)**
 - [bokeh](https://github.com/bokeh/bokeh) (tested on 2.1.1)
 - PIL (tested on 7.2.0)
-- cachetools (tested on 4.1.1) (if you select the same cell in a short period of time, cachetools would display the cached image instead of rendering a new one. **Optional**)
-- [cmocean](https://github.com/matplotlib/cmocean) (for beautiful cmaps **Optional**)
+- cachetools (tested on 4.1.1) (**Optional** if you select the same cell in a short period of time, cachetools would display the cached image instead of rendering a new one. )
+- [cmocean](https://github.com/matplotlib/cmocean) (**Optional** for beautiful cmaps.)
 
 # Installation
 1. Install all the dependencies listed above
