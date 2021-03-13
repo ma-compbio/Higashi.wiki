@@ -36,3 +36,7 @@ Follow the links below to get started:
 --------------------------
 
 Higashi is constantly being updated, see [change log](Change-Log) for the updating history
+
+# Contact
+
+Please contact ruochiz@andrew.cmu.edu or raise an issue in the github repo with any questions about installation or usage. 
