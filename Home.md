@@ -3,7 +3,7 @@
 
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/logo2.png" align="right"
      alt="logo" width="270">
-[***Multiscale and integrative single-cell Hi-C analysis with Higashi***](https://www.biorxiv.org/content/10.1101/2020.12.13.422537v1)
+[***Multiscale and integrative single-cell Hi-C analysis with Higashi***](https://doi.org/10.1101/2020.12.13.422537)
 
 Higashi is a computational framework for scHi-C analysis with the following features:
 -  Higashi represents the scHi-C dataset as a **hypergraph** 
