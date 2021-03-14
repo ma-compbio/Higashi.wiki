@@ -1,5 +1,5 @@
 # Step 1: Configure the parameters
-All customizable parameters are stored in a JSON config file. An example config file can be found in `config_dir/example.JSON`. The path to this JSON config file will be needed in Step 3.
+All customizable parameters are stored in a JSON config file. The path to this JSON config file will be needed in Step 3.
 
 For all parameters below, when certain parameter is marked as ***Optional*** it means you can left those parameters out when they are not applicable.
 
