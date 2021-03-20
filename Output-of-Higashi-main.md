@@ -4,7 +4,10 @@ See tutorials for examples on how to use these output files.
 # Embedding vectors
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/PFC_embed.png" align="right"
      alt="embed" width="245">
-The embedding vectors are saved with the name `{embedding_name}_{id}_origin.npy`. 
+
+The single cell embeddings are saved with the name `{embedding_name}_0_origin.npy`. 
+
+Besides the cell embeddings, the embeddings for the genomic bins are also saved with the name `{embedding_name}_{id}_origin.npy`. 
 
 - The `{embedding_name}` is the parameter in the configuration file. 
 - The `{id}` starts at 0, ends with the number of chromosomes that is contained in the training data. 0 corresponds to the cell embeddings. 1 ~ corresponds to embeddings of bins from each chromosome.
