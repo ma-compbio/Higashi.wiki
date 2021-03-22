@@ -55,7 +55,7 @@ For all parameters below, when certain parameter is marked as ***Optional*** it 
 |  cpu_num | int| ***Required*** |Higashi is optimized for multiprocessing. Limit the number of cores to use with this param. -1 represents use all available cpu.  |-1
 |  gpu_num | int| ***Required*** |Higashi is optimized to utilize multiple gpus for computational efficiency. Higashi won't use all these gpus throughout the time. For co-assayed data, it would use multiple gpus in the processing step. For all data, Higashi would train and impute scHi-C on different gpus for computational efficiency. This parameters should be non negative. |8
 
-**Note**: The cpu_num and gpu_num do not necessarily correspond to the physical number of cpu cores or gpu cards. They actually refers to how many parallel threads are used. For instance, one 2080 Ti GPU card with ~ 10GB memory can actually fit 2 threads of imputation for 4DN sciHi-C datasets at 1Mb. So even with one gpu card, one can still set gpu_num to be larger than 1 for much faster imputation.
+**Note**: The cpu_num and gpu_num do not necessarily correspond to the physical number of cpu cores or gpu cards. They actually refers to how many parallel threads are used. 
 
 ## Visualization related parameters
 | params       |Type | Required/Optional | description                  | example                   |
