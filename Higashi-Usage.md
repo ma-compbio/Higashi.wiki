@@ -44,8 +44,8 @@ For all parameters below, when certain parameter is marked as ***Optional*** it 
 |  minimum_distance|int| ***Required*** |Minimum genomic distance between a pair of genomc bins to impute (bp) | 1000000
 |  maximum_distance|int|  ***Required*** |Maximum genomic distance between a pair of genomc bins to impute (bp, -1 represents no constraint)| -1
 |  neighbor_num| int| ***Required*** |Number of neighboring cells to incorporate when making imputation | 5
-| impute_no_nbr | bool | ***Optional***|Whether to impute the contact maps without borrowing neighbor information. When not included, it will be set as true. | true
-| impute_with_nbr | bool | ***Optional***|Whether to impute the contact maps with neighbor information borrowed. When not included, it will be set as true.| true
+| impute_no_nbr | bool | ***Optional***|Whether to impute the contact maps without borrowing neighbor information. When not included, it will be set as true. (Recommended to be set as true) | true
+| impute_with_nbr | bool | ***Optional***|Whether to impute the contact maps with neighbor information borrowed. When not included, it will be set as true. (Recommended to be set as true) | true
 
 
 ## Computational resources related parameters
