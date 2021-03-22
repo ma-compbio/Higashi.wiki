@@ -46,6 +46,7 @@ For all parameters below, when certain parameter is marked as ***Optional*** it 
 |  neighbor_num| int| ***Required*** |Number of neighboring cells to incorporate when making imputation | 5
 | impute_no_nbr | bool | ***Optional***|Whether to impute the contact maps without borrowing neighbor information. When not included, it will be set as true. (Recommended to be set as true) | true
 | impute_with_nbr | bool | ***Optional***|Whether to impute the contact maps with neighbor information borrowed. When not included, it will be set as true. (Recommended to be set as true) | true
+| correct_be_impute | bool | ***Optional***| Whether taking batch effects into account and try to remove batch effects when imputing. When set as true, `batch_id` parameter must be included. | false
 
 
 ## Computational resources related parameters
