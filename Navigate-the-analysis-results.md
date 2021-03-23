@@ -16,10 +16,10 @@ There are five components of the Higashi-vis tool:
 </p>
 
 Now, let's start to use Higashi-vis! The tutorial would include the following contents:
-- [[Select the dataset to visualize]]
-- [[Visualization of the embedding vectors]]
-- [[Synchronized navigation of single-cell contact maps]]
-- [[Configure the styles of the contact maps]]
+- [[Dataset selection]]
+- [[Embeddings visualization]]
+- [[Synchronized navigation of contact maps]]
+- [[Contact map style configuration]]
 - [[Other components]]
 
 If you feel any part of the Higashi-vis is not clearly explained or any suggestions in general, feel free to raise an issue in the Github repo.
