@@ -4,6 +4,7 @@
   - Add options for imputing batch-effects corrected contact maps
 - Bug fix
   - Fix the parser for scA/B compartment calling
+  - Fix the imputation process (previous version accidentally include batch effects related factors again)
 
 # 2021-03-13
 - Feature update
