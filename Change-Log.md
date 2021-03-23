@@ -2,19 +2,20 @@
 - Feature update
   - Much faster imputation with pytorch sparse operations
   - Add options for imputing batch-effects corrected contact maps
+  - Improve the imputation results
 - Bug fix
   - Fix the parser for scA/B compartment calling
-  - Fix the imputation process (previous version accidentally include batch effects related factors again)
 
 # 2021-03-13
 - Feature update
   - Runtime and memory optimization for processing structured dataframe (with multiprocessing support).
   - Add options for not imputing
   - Add options for customizable epoch numbers and automatically loading previous models
+  - Improve the imputation results
 - Bug fix
   - Previous version has an error that when the `data.txt` include a chromosome that is not included in the chrom_list, the interactions of that chromosome would be randomly included.
   - Previous version used wrong version of code for batch effects removal.
-  - Accidentally include batch effects related factors in the imputation scheme.
+ 
  
 # 2021-03-05
 - Feature update
