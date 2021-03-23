@@ -1,8 +1,9 @@
 # 2021-03-20
 - Feature update
   - Much faster imputation with pytorch sparse operations
+  - Further improve the imputation results and reduce potential batch effects
   - Add options for imputing batch-effects corrected contact maps
-  - Improve the imputation results
+  
 - Bug fix
   - Fix the parser for scA/B compartment calling
 
