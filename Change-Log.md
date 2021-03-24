@@ -4,6 +4,7 @@
   - Further improve the imputation results and reduce potential batch effects (corresponding options added to the configuration file)
 - Bug fix
   - Fix the parser for scA/B compartment calling
+  - Fix the parser for scTAD calling
 
 # 2021-03-13
 - Feature update
