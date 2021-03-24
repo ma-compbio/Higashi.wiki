@@ -40,7 +40,7 @@ import numpy
 with h5py.File(os.path.join(temp_dir, "%s_%s_nbr_1_impute.hdf5" % (chrom, embedding_name)), "r") as impute_f:
     coordinates = impute_f['coordinates']
     xs, ys = coordinates[:, 0], coordinates[:, 1]
-    size = int(np.max(xs)) + 1
+    size = int(np.max(ys)) + 1
     cell_list = trange(len(list(impute_f.keys())) - 1)
     m1 = np.zeros((size, size))
     for i in cell_list:
