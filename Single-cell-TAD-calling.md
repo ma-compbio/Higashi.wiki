@@ -65,11 +65,11 @@ Please execute the following code:
 
 ```bash
 cd Code/
-python scTAD.py -c {CONFIG_PATH} -n {NEIGHBOR_FLAG} --window_ins {WINDOW1} --window_tad {WINDOW2}
+python scTAD.py -c {CONFIG_PATH} --neighbor --window_ins {WINDOW1} --window_tad {WINDOW2}
 ```
 
 - Fill in the `{CONFIG_PATH}` with the path to the configuration JSON file that you created when executing Higashi-main. 
-- Fill in the `{NEIGHBOR_FLAG}` with True or False which indicates calling TADs on the imputed contact maps with or without utilizing neighboring cells' information.
+- When including `--neighbor` or `-n`, the algorithm will call TADs on the imputed contact maps with neighboring cells' information utilized.
 - Fill in the `{WINDOW1}` with int, which represents the window size to calculate the insulation scores.
 - Fill in the `{WINDOW2}` with int, which represents the window size to call the boundaries based on the insulation scores (the local minima of the insulation scores within the windows would be a potential domain boundary).
 
