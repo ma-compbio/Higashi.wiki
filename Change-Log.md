@@ -6,7 +6,7 @@
   - The output of scCompartment.py now consists compartment_zscore and compartment_raw as well, which corresponds to z-score normalized scA/B compartment values and unnormalized ones.
   - Improve the post-processing steps by merging multiple I/O intensive jobs to one process. 
 - Bug fix
-  - Fix the scCompartment.py for chromosomes with only one arm (non-human species) Thanks [@tarak77](https://github.com/tarak77) for identifying the issue.
+  - Fix the scCompartment.py for chromosomes with only one arm (non-human species). Thanks [@tarak77](https://github.com/tarak77) for identifying the issue.
   - Higashi2SCool.py is not functioning correctly. (Will be fixed in the next version)
 
 # 2021-03-20
