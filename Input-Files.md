@@ -9,9 +9,10 @@ All these input files should be put under the same directory. The path to this d
 
 The old `cell_name` column is deprecated due to redundancy. The corresponding info can be included in the `label_info.pickle`.
 
-
+  <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/cell_name.png" align="right"
+     alt="logo" width="400">
 2. `label_info.pickle`, a python pickle file of a dictionary storing labeled information of cells. If there is no labeled information, please create an empty dictionary in python and save it as a pickle. An example of the structure of the dictionary and how to save it as the pickle:
-  
+
   ```python
   import pickle
   output_label_file = open("label_info.pickle", "wb")
@@ -25,12 +26,11 @@ The old `cell_name` column is deprecated due to redundancy. The corresponding in
   ``` 
    The order of the labeled vector should be consistent with the `cell_id` column of the `data.txt`
 
-**Note:** the key name `cell_name_higashi` is preserved for the specific purpose of associating cell_id to the cell_name. The corresponding info would now be displayed in the Higashi_vis. (See demo below):
+**Note:** the key name `cell_name_higashi` is preserved for the specific purpose of associating `cell_id` to the cell name. The corresponding info would now be displayed in the Higashi_vis. (See demo at the right hand side):
 
-<p align="center">
-<img src="https://github.com/ma-compbio/Higashi/blob/main/figs/cell_name.png" align="middle"
-     alt="logo" width="1200">
-</p>
+
+
+
   
  3. **(Optional)** `sc_signal.hdf5`, a hdf5 file for storing the coassayed signals. The structure of the hdf5 file:
  
