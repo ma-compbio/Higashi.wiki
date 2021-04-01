@@ -1,3 +1,14 @@
+# 2021-04-01
+- Feature update
+  - Remove the requirement of cell_name in data.txt
+  - Higashi-vis now support displaying cell name that is stored in `label_info.pickle` by the preserved key value `cell_name_higashi`
+  - More reasonable multiprocessing for scCompartment and scTAD (1~3 process for IO intensive jobs and about 20 process for computational intensive jobs)
+  - The output of scCompartment.py now consists compartment_zscore and compartment_raw as well, which corresponds to z-score normalized scA/B compartment values and unnormalized ones.
+  - Improve the post-processing steps by merging multiple I/O intensive jobs to one process. 
+- Bug fix
+  - Fix the scCompartment.py for chromosomes with only one arm (non-human species) Thanks [@tarak77](https://github.com/tarak77) for identifying the issue.
+  - Higashi2SCool.py is not functioning correctly. (Will be fixed in the next version)
+
 # 2021-03-20
 - Feature update
   - Much faster imputation with pytorch sparse operations
