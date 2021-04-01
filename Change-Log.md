@@ -1,5 +1,6 @@
 # 2021-04-01
 - Feature update
+  - **We now support selecting groups of cells and save the merged imputation results in .cool format.**
   - Remove the requirement of cell_name in data.txt
   - **Higashi-vis now support displaying cell name that is stored in `label_info.pickle` by the preserved key value `cell_name_higashi`**
   - Use im.show in pyplot instead of seaborn.heatmap for faster rendering
