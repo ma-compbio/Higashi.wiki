@@ -65,7 +65,7 @@ python Merge2Cool.py -c {CONFIG_PATH} -o {OUTPUT_PREFIX} -l {SELECTION_LIST} -t 
 - When including `--neighbor` or `-n`, the algorithm will call TADs on the imputed contact maps with neighboring cells' information utilized.
 
 With this script, one can create individual .cool files for each single cell, by inputing a list that goes `[cell_0, cell_1, cell_2, ..., cell_N]` and specify the `{SELECTION_LIST_TYPE}` as `group`. 
-# However, for datasets with large number of cells, it would result in thousands of files with redundant information stored. It is recommended to save scHi-C as SCool to save space.
+
 
 ## Transform into SCool format (Deprecated for now)
 
