@@ -9,6 +9,9 @@
 - scikit-learn (tested on 0.23.2)
 - tqdm (tested on 4.50.2)
 
+**Output to cool/scool**
+- [Cooler](https://github.com/open2c/cooler) (tested on 0.8.11)
+
 **Generating visualization plots (Higashi-analysis/Higashi-vis)**
 - seaborn
 - matplotlib
