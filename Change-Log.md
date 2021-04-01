@@ -1,7 +1,7 @@
 # 2021-04-01
 - Feature update
   - Remove the requirement of cell_name in data.txt
-  - Higashi-vis now support displaying cell name that is stored in `label_info.pickle` by the preserved key value `cell_name_higashi`
+  - **Higashi-vis now support displaying cell name that is stored in `label_info.pickle` by the preserved key value `cell_name_higashi`**
   - More reasonable multiprocessing for scCompartment and scTAD (1~3 process for IO intensive jobs and about 20 process for computational intensive jobs)
   - The output of scCompartment.py now consists compartment_zscore and compartment_raw as well, which corresponds to z-score normalized scA/B compartment values and unnormalized ones.
   - Improve the post-processing steps by merging multiple I/O intensive jobs to one process. 
@@ -11,7 +11,7 @@
 
 # 2021-03-20
 - Feature update
-  - Much faster imputation with pytorch sparse operations
+  - **Much faster imputation with pytorch sparse operations**
   - Further improve the imputation results and reduce potential batch effects (corresponding options added to the configuration file)
 - Bug fix
   - Fix the parser for scA/B compartment calling
@@ -20,7 +20,7 @@
 # 2021-03-13
 - Feature update
   - Runtime and memory optimization for processing structured dataframe (with multiprocessing support).
-  - Add options for not imputing
+  - Add options for not imputing (deprecated after 2021-04-01 update)
   - Add options for customizable epoch numbers and automatically loading previous models
   - Improve the imputation results
 - Bug fix
@@ -45,7 +45,7 @@
 - Bug fix
    - Fix the calculation of weights of the neighborhood information
 
-# 2021-Feb
+# 2021-02
 - Feature update
   - Adding single cell TAD calling code
   - Adding single cell compartment calling code
