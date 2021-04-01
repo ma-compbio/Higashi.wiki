@@ -43,7 +43,7 @@ Use the `color scheme` dropdown menu to decide how to color the scatter plot. Hi
 In Higashi-vis, besides the label information provided in the `label_info.pickle`, it also provides three extra coloring schemes.
 - kde: log pdf value from kernel density estimation
 - kde_ratio: log difference of pdf from kernel density estimation with different kernel bandwidth (which can be regarded as local density)
-- read_count: log count of the read counts
+- read_count: log10 of the read counts of the selected chromosome 
 
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/choosing_color.gif" align="middle"
