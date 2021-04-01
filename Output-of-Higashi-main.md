@@ -52,6 +52,8 @@ with h5py.File(os.path.join(temp_dir, "%s_%s_nbr_1_impute.hdf5" % (chrom, embedd
 
 ## Transform into SCool format
 
+*Note:* The Higashi2SCool.py cannot fulfill the original purpose. Please do not use it until further notice.
+
 We also provide a script that can transform this output hdf5 file to the SCool format. Detailed documentaion of the SCool format can be found at https://cooler.readthedocs.io/en/latest/schema.html?highlight=scool#single-cell-single-resolution). To do that run the following command
 
 ```bash
