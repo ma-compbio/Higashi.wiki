@@ -64,6 +64,8 @@ Use the `scatter size` slider to choose the size of the dots in the scatter plot
 
 When your mouse hover over elements such as the dots in the scatter plot or the bar in the ***Statistics visualization panel***, more detailed information such as the cell index, how many cells are there for a specific group would be displayed.
 
+**Update after 2021-04-01**: If `cell_name_higashi` is provided in the `label_info.pickle`, the cell name information would also be displayed here when the mouse hover over a dot in the scatter plot.
+
 <p align="center">
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/hover.gif" align="middle"
      alt="logo" width="1200">
