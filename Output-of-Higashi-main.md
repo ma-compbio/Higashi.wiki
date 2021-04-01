@@ -51,7 +51,7 @@ with h5py.File(os.path.join(temp_dir, "%s_%s_nbr_1_impute.hdf5" % (chrom, embedd
 ```
 
 ## Transform imputation results to .cool files.
-We provide a script that can select groups of cells, merge the imputation results and .cool files. Detailed documentaion of the Cool format can be found at https://cooler.readthedocs.io/en/latest/schema.html?). 
+We provide a script that can select groups of cells, merge the imputation results and save as .cool files. Detailed documentation of the .cool format can be found at https://cooler.readthedocs.io/en/latest/schema.html?). 
 
 To do that run the following command
 
