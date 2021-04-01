@@ -50,7 +50,24 @@ with h5py.File(os.path.join(temp_dir, "%s_%s_nbr_1_impute.hdf5" % (chrom, embedd
         m1 = m1 + m1.T		
 ```
 
-## Transform into SCool format
+## Transform imputation results to .cool format
+We provide a script that can select groups of cells, merge the imputation results and .cool files. Detailed documentaion of the Cool format can be found at https://cooler.readthedocs.io/en/latest/schema.html?). To do that run the following command
+
+```bash
+python Merge2Cool.py -c {CONFIG_PATH} -o {OUTPUT_PREFIX} -l {SELECTION_LIST} -t {SELECTION_LIST_TYPE} -n 
+```
+- Fill in the `{CONFIG_PATH}` with the path to the configuration JSON file that you created when executing Higashi-main. 
+- Fill in the `{OUTPUT_PREFIX}` with the path and prefix of the output cool names.
+- Fill in the `{SELECTION_LIST}` with the path to a list. The file format for this list can be either .txt or .npy. You can specify what groups of cells you want to merge and output in two ways:
+  - The list contains the `cell_id` of interest, e.g. `[1,2,10,20,135,..,]`. When doing so, the imputation results of these cells would be selected, merged and saved in a file named `{OUTPUT_PREFIX}.cool`.
+  - The list contains the group information, e.g. `['GM12878', 'GM12878', .., 'K562']`. When doing so, the imputation results of cells from each group would be selected, merged and saved in files such as `{OUTPUT_PREFIX}_GM12878.cool, {OUTPUT_PREFIX}_K562.cool`, etc.
+- Fill in the `SELECTION_LIST_TYPE` with either `selected` or `group`. `selected` represents the first way of specifying cells of interest, while `group` represents the second way (described right above).
+- When including `--neighbor` or `-n`, the algorithm will call TADs on the imputed contact maps with neighboring cells' information utilized.
+
+With this script, one can create individual .cool files for each single cell, by inputing a list that goes `[cell_0, cell_1, cell_2, ..., cell_N]` and specify the `{SELECTION_LIST_TYPE}` as `group`. 
+# However, for datasets with large number of cells, it would result in thousands of files with redundant information stored. It is recommended to save scHi-C as SCool to save space.
+
+## Transform into SCool format (Deprecated for now)
 
 **Note: The Higashi2SCool.py cannot fulfill the original purpose. Please do not use it until further notice.**
 
