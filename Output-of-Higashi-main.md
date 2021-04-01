@@ -50,8 +50,10 @@ with h5py.File(os.path.join(temp_dir, "%s_%s_nbr_1_impute.hdf5" % (chrom, embedd
         m1 = m1 + m1.T		
 ```
 
-## Transform imputation results to .cool format
-We provide a script that can select groups of cells, merge the imputation results and .cool files. Detailed documentaion of the Cool format can be found at https://cooler.readthedocs.io/en/latest/schema.html?). To do that run the following command
+## Transform imputation results to .cool files.
+We provide a script that can select groups of cells, merge the imputation results and .cool files. Detailed documentaion of the Cool format can be found at https://cooler.readthedocs.io/en/latest/schema.html?). There are amazing tools developed for processing, analyzing, and visualizing .cool files ([Cooler](https://github.com/open2c/cooler), [Necleome Browser](http://vis.nucleome.org/entry/), [HiGlass](https://higlass.io/)).
+
+To do that run the following command
 
 ```bash
 python Merge2Cool.py -c {CONFIG_PATH} -o {OUTPUT_PREFIX} -l {SELECTION_LIST} -t {SELECTION_LIST_TYPE} -n 
@@ -65,6 +67,8 @@ python Merge2Cool.py -c {CONFIG_PATH} -o {OUTPUT_PREFIX} -l {SELECTION_LIST} -t 
 - When including `--neighbor` or `-n`, the algorithm will call TADs on the imputed contact maps with neighboring cells' information utilized.
 
 With this script, one can create individual .cool files for each single cell, by inputing a list that goes `[cell_0, cell_1, cell_2, ..., cell_N]` and specify the `{SELECTION_LIST_TYPE}` as `group`. 
+
+
 
 
 ## Transform into SCool format (Deprecated for now)
