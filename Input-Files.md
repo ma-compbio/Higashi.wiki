@@ -1,12 +1,14 @@
 All these input files should be put under the same directory. The path to this directory will be needed when configure the input files (See details in [Usage](Higashi-Usage)). 
-1. `data.txt`, a tab separated file with the following columns: `['cell_name','cell_id', 'chrom1', 'pos1', 'chrom2', 'pos2', 'count']` (headers should be included in the first row). The meaning for these columns are:
-    1. `cell_name`: (str), name for each cell, can be the cellular barcode or any random name. Must be unique for each cell
-    2. `cell_id`: (int), id for each cell, start from 0. Recommend to be continuous (0, 1, 2, ..., #cell - 1)
-    3. `chrom1`: (str), chromosome name for fragment 1
-    4. `pos1`: (int), location for fragment 1
-    5. `chrom2`: (str), chromosome name for fragment 2
-    6. `pos2`: (int), location for fragment 2. Note that only intra-chromosomal reads are used in Higashi. There is no need to guarantee that fragment 2 has larger coordinate value than fragment 1 as the following processing code would take care of it.
-    7. `count`: (int or float), count number or normalized weight for the interaction.
+1. `data.txt`, a tab separated file with the following columns: `['cell_id', 'chrom1', 'pos1', 'chrom2', 'pos2', 'count']` (headers should be included in the first row). The meaning for these columns are:
+    1. `cell_id`: (int), id for each cell, start from 0. Recommend to be continuous (0, 1, 2, ..., #cell - 1)
+    2. `chrom1`: (str), chromosome name for fragment 1
+    3. `pos1`: (int), location for fragment 1
+    4. `chrom2`: (str), chromosome name for fragment 2
+    5. `pos2`: (int), location for fragment 2. Note that only intra-chromosomal reads are used in Higashi. There is no need to guarantee that fragment 2 has larger coordinate value than fragment 1 as the following processing code would take care of it.
+    6. `count`: (int or float), count number or normalized weight for the interaction.
+
+The old `cell_name` column is deprecated due to redundancy. The corresponding info can be included in the `label_info.pickle`.
+
 
 2. `label_info.pickle`, a python pickle file of a dictionary storing labeled information of cells. If there is no labeled information, please create an empty dictionary in python and save it as a pickle. An example of the structure of the dictionary and how to save it as the pickle:
   
@@ -22,6 +24,13 @@ All these input files should be put under the same directory. The path to this d
   pickle.dump(label_info, output_label_file)
   ``` 
    The order of the labeled vector should be consistent with the `cell_id` column of the `data.txt`
+
+**Note:** the key name `cell_name_higashi` is preserved for the specific purpose of associating cell_id to the cell_name. The corresponding info would now be displayed in the Higashi_vis. (See demo below):
+
+<p align="center">
+<img src="https://github.com/ma-compbio/Higashi/blob/main/figs/cell_name.png" align="middle"
+     alt="logo" width="1200">
+</p>
   
  3. **(Optional)** `sc_signal.hdf5`, a hdf5 file for storing the coassayed signals. The structure of the hdf5 file:
  
