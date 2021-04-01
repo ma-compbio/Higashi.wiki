@@ -1,5 +1,5 @@
 # 2021-04-01
-Thanks [@tarak77](https://github.com/tarak77) for being the beta user of some of the new features and identifying bugs.
+Thank [@tarak77](https://github.com/tarak77) for being the beta user of some of the new features and identifying bugs.
 - Feature update
   - **We now support selecting groups of cells and save the merged imputation results in .cool format. (Merge2Cool.py)**
   - Remove the requirement of cell_name in data.txt
