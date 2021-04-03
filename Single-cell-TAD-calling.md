@@ -67,7 +67,7 @@ Please execute the following code:
 cd Code/
 python scTAD.py [-c CONFIG] [--window_ins INS] [--window_tad TAD] --neighbor
 
-'''
+'
 optional arguments:
 -n, --neighbor        Call TADs on the imputed maps with neighboring cell information utilized.
 
@@ -79,7 +79,7 @@ required arguments:
 --window_tad TAD      The window size to call the boundaries based on the insulation scores. The 
                       local minima of the insulation scores within the windows would be a potential 
                       domain boundary. Must be larger than the resolution of Hi-C. (default: 500000)
-'''
+'
 ```
 
 The code will calculate single cell insulation scores, call domain boundaries based on the insulation score, and calibrating the single cell TAD-like domain boundaries successively. 
