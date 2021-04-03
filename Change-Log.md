@@ -8,6 +8,7 @@ Thank [@tarak77](https://github.com/tarak77) for being the beta user of some of 
   - More reasonable multiprocessing for scCompartment and scTAD (1~3 process for IO intensive jobs and about 20 process for computational intensive jobs)
   - The output of scCompartment.py now consists compartment_zscore and compartment_raw as well, which corresponds to z-score normalized scA/B compartment values and unnormalized ones.
   - Improve the post-processing steps by merging multiple I/O intensive jobs to one process. 
+  - Improve the documentation of the code usage.
 - Bug fix
   - Fix the scCompartment.py for chromosomes with only one arm (non-human species). 
   - Higashi2SCool.py is not functioning correctly. (Will be fixed in the next version)
