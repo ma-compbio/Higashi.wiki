@@ -21,28 +21,36 @@ We then use this bulk projection matrix to transform the single-cell Pearson cor
 
 Please execute the following code:
 
+
 ```bash
 cd Code/
-python scCompartment.py -c {CONFIG_PATH}  --calib_file {CALIB_FILE} --calib --neighbor
+python scCompartment.py [-c CONFIG] [--calib_file FILE] [--calib] [--neighbor]
+
+'
+optional arguments:
+-n, --neighbor        Call compartments on the imputed maps with neighboring cell information utilized.
+--calib_file FILE     The path to the calibration file (CG ratio, CpG density or bulk A/B compartment 
+                      annotations etc.)
+--calib               Calibrate the sign of the called A/B compartments. When using this option the 
+                      `calib_file` would be required. 
+
+required arguments:
+-c CONFIG             The path to the configuration JSON file that you created in the step.
+'
 ```
 
-- Fill in the `{CONFIG_PATH}` with the path to the configuration JSON file that you created when executing Higashi-main. 
-- Fill in the `{CALIB_FILE}` with the path to the calibration file (CG ratio, CpG density or bulk A/B compartment annotations etc.)
-- When including `--calib`, the algorithm would calibrate the sign of the called A/B compartments, and the `calib_file` would be required. 
-- When including `--neighbor or -n`, the algorithm would call single cell A/B compartments based on the imputation of Higashi with neighbor information used.
-
-The `{CALIB_FILE}` should have the following format (a tab-separated text file):
+The `FILE` should have the following format (a tab-separated text file):
 
 ```
-chr1	0	0.0323533
-chr1	1000000	0.033473
-chr1	2000000	0.0275663
-chr1	3000000	0.0193224
-chr1	4000000	0.012299
-chr1	5000000	0.020483
-chr1	6000000	0.017645
-chr1	8000000	0.01735
-chr1	8000000	0.016412
+chr1	0	  0.0323533
+chr1	1000000	  0.033473
+chr1	2000000	  0.0275663
+chr1	3000000	  0.0193224
+chr1	4000000	  0.012299
+chr1	5000000	  0.020483
+chr1	6000000	  0.017645
+chr1	8000000	  0.01735
+chr1	8000000	  0.016412
 ```
 
 **Note**: Higashi assumes that larger values corresponds to higher likelihood for a bin being A compartments. So if the used calibration file do not follow this convention, please adapt the signals accordingly.
@@ -51,10 +59,15 @@ We also provided a script called `CpG_density.py` to calculate the CpG density, 
 
 ```bash
 cd Code
-python CpG_density.py -g {FASTA_FILE} -w {WINDOW_SIZE}
+python CpG_density.py [-g FASTA] [-w WINDOW]
+
+
+'
+required arguments:
+-g FASTA              The path to the genome reference fasta file.
+-w WINDOW             The window size, should be the same as the imputation resolution.
+'
 ```
 
-- Fill the `{FASTA_FILE}` with the path to the genome reference fasta file.
-- Fill the `{WINDOW_SIZE}` with the window size.
 
 The code would generate a file `cpg_density.txt` at the `Code/` folder, which can be directly used as the `{CALIB_FILE}` in the above single cell A/B compartment calling algorithm.
