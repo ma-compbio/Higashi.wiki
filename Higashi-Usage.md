@@ -85,7 +85,7 @@ Before each step is executed, a message would be printed indicating the progress
 # Step 3: Train the Higashi model
 
 ```
-python main_cell.py [-c CONFIG_PATH] [-s START_STEP]
+python main_cell.py [-c CONFIG] [-s START]
 
 optional arguments:
 -s {1,2,3}            The start step of Higashi program. Can be used to continue Higashi 
