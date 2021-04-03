@@ -58,10 +58,9 @@ To do that run the following command
 ```bash
 python Merge2Cool.py [-c CONFIG] [-o OUTPUT] [-l LIST_PATH] [-t LIST_TYPE] [-n] 
 
-'''
+'
 optional arguments:
--n, --neighbor        Create .cool files for imputed maps with neighboring cells' information utilized.
-
+-n, --neighbor        Create .cool files for imputed maps with neighboring cell information utilized.
 
 required arguments:
 -c CONFIG             The path to the configuration JSON file that you created in the step.
@@ -71,12 +70,13 @@ required arguments:
                       1. The list contains the `cell_id` of interest, e.g. [1,2,10,20,135,..,]. When 
                       doing so, the imputation results of these cells would be selected, merged and saved 
                       in a file named {OUTPUT}.cool.
-                      2. The list contains the group information, e.g. ['GM12878', 'K562', ..., 'K562']. 
+                      2. The list contains the group information, e.g. [GM12878, K562, ..., K562]. 
                       When doing so, the imputation results of cells from each group would be selected, 
                       merged and saved in files such as {OUTPUT}_GM12878.cool, etc.
 -t {selected, group}  `selected` represents the first way of specifying cells of interest, while `group` 
                       represents the second way.
-'''
+'
+
 ```
 
 With this script, one can create individual .cool files for each single cell by inputing a list that goes `[cell_0, cell_1, cell_2, ..., cell_N]` and specify the `{LIST_TYPE}` as `group`. 
