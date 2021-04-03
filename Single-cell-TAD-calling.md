@@ -65,13 +65,22 @@ Please execute the following code:
 
 ```bash
 cd Code/
-python scTAD.py -c {CONFIG_PATH} --neighbor --window_ins {WINDOW1} --window_tad {WINDOW2}
-```
+python scTAD.py [-c CONFIG] [--window_ins INS] [--window_tad TAD] --neighbor
 
-- Fill in the `{CONFIG_PATH}` with the path to the configuration JSON file that you created when executing Higashi-main. 
-- When including `--neighbor` or `-n`, the algorithm will call TADs on the imputed contact maps with neighboring cells' information utilized.
-- Fill in the `{WINDOW1}` with int, which represents the window size to calculate the insulation scores (Must be larger than the resolution of Hi-C).
-- Fill in the `{WINDOW2}` with int, which represents the window size to call the boundaries based on the insulation scores (the local minima of the insulation scores within the windows would be a potential domain boundary) (Must be larger than the resolution of Hi-C).
+'''
+optional arguments:
+-n, --neighbor        Call TADs on the imputed maps with neighboring cell information utilized.
+
+
+required arguments:
+-c CONFIG             The path to the configuration JSON file that you created in the step.
+--window_ins INS      The window size to calculate the insulation scores. Must be larger than the 
+                      resolution of Hi-C. (default: 1000000)
+--window_tad TAD      The window size to call the boundaries based on the insulation scores. The 
+                      local minima of the insulation scores within the windows would be a potential 
+                      domain boundary. Must be larger than the resolution of Hi-C. (default: 500000)
+'''
+```
 
 The code will calculate single cell insulation scores, call domain boundaries based on the insulation score, and calibrating the single cell TAD-like domain boundaries successively. 
 The description of the output files can be found [here](Output-of-Higashi-analysis)
