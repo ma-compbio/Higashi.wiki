@@ -55,10 +55,10 @@ We provide a script that can select groups of cells, merge the imputation result
 
 To do that run the following command
 
-```
+```bash
 python Merge2Cool.py [-c CONFIG] [-o OUTPUT] [-l LIST_PATH] [-t LIST_TYPE] [-n] 
 
-
+'''
 optional arguments:
 -n, --neighbor        Create .cool files for imputed maps with neighboring cells' information utilized.
 
@@ -76,6 +76,7 @@ required arguments:
                       merged and saved in files such as {OUTPUT}_GM12878.cool, etc.
 -t {selected, group}  `selected` represents the first way of specifying cells of interest, while `group` 
                       represents the second way.
+'''
 ```
 
 With this script, one can create individual .cool files for each single cell by inputing a list that goes `[cell_0, cell_1, cell_2, ..., cell_N]` and specify the `{LIST_TYPE}` as `group`. 
