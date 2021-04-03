@@ -78,5 +78,5 @@ required arguments:
                       represents the second way.
 ```
 
-With this script, one can create individual .cool files for each single cell by inputing a list that goes `[cell_0, cell_1, cell_2, ..., cell_N]` and specify the `{SELECTION_LIST_TYPE}` as `group`. 
+With this script, one can create individual .cool files for each single cell by inputing a list that goes `[cell_0, cell_1, cell_2, ..., cell_N]` and specify the `{LIST_TYPE}` as `group`. 
 
