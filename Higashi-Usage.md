@@ -11,7 +11,7 @@ For all parameters below, when certain parameter is marked as ***Optional*** it 
 |  data_dir| str| ***Required***| Directory where the data are stored | "/sn-m3C-seq"
 |   structured | bool |***Required*** |  Whether the data.txt file is structured (interaction pairs of a cell i is successive in the dataframe not randomly placed). If the data.txt is organized before, it could save a lot of memory and time for processing | true
 |  temp_dir| str| ***Required***|Directory where the temporary files will be stored. An empty folder will be created if it doesn't exists. | "../Temp/sn-m3C_1Mb"
-|  genome_reference_path| str|***Required*** |  Path of the genome reference file from USCS  Genome Browser, will be usde to generate bin nodes | "../hg19.chrom.sizes.txt"
+|  genome_reference_path| str|***Required*** |  Path of the genome reference file from USCS  Genome Browser, will be used to generate bin nodes | "../hg19.chrom.sizes.txt"
 |  cytoband_path| str|***Required*** | Path of the cytoband reference file from USCS Genome Browser, will be used to remove centromere regions | "../cytoBand_hg19.txt"
 |  coassay| bool | ***Optional***|Using co-assayed signals or not | true
 |  coassay_signal| str| ***Optional***|Name of the co-assayed signals in the hdf5 file to use (can be empy) | "meth_cg-100kb-cg_rate"
