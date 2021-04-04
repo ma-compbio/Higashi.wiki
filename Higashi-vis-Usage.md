@@ -23,7 +23,7 @@ The `visual_config.JSON` file should have the following content:
   ]
 }
 ```
-where `{PATH1}`, `{PATH2}` is the path to the Higashi configuration files that you before (See details [here](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-1-configure-the-parameters))
+where `{PATH1}`, `{PATH2}` is the path to the Higashi configuration files that is created before (See details [here](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-1-configure-the-parameters))
 
 # Launch the service
 
