@@ -60,7 +60,8 @@ For all parameters below, when certain parameter is marked as ***Optional*** it 
 |--------------|-----|-----|------------------------------|---------------------------|
 | UMAP_params | dict |  ***Optional***|Parameters that'll be passed to Higashi-vis. Higashi-vis will use these parameters when calculating UMAP visualization. Follow the naming convention of the package umap | {"n_neighbors": 30, "min_dist": 0.3|
 |TSNE_params | dict |  ***Optional***|Similar to UMAP_params. Follow the naming convention of tsne in sklearn | {"n_neighbors": 15}
-| random_walk | bool |  ***Optional***| Whether run linear_convolution and randomwalk-with-restart at the processing part for visualization. Code adapted from scHiCluster. Do not recommend when resolution goes higher than 100Kb. When not included, it will be set as false in default. | false    
+| random_walk | bool |  ***Optional***| Whether run linear_convolution and randomwalk-with-restart at the processing part for visualization. Code adapted from scHiCluster. Do not recommend when resolution goes higher than 100Kb. When not included, it will be set as false in default. | false   
+| vis_palette | dict | ** Optional ** | Custom palette for a specific label_info. | {"cluster label":  {"L23": "#e51f4e", "L4": "#45af4b", "L5": "#ffe011", "L6": "#0081cc", "Ndnf": "#ff7f35", "Vip": "#951eb7", "Pvalb": "#4febee"}} |
 
 # Step 2: Data processing 
 Run the following commands to process the input data.
@@ -68,9 +69,10 @@ Run the following commands to process the input data.
 cd Code
 python Process.py [-c CONFIG]
 
-
+'
 required arguments: 
 -c CONFIG             The path to the configuration JSON file that you created in the step
+'
 ```
 This script will finish the following tasks:
 - generate a dictionary that'll map genomic bin loci to the node id.
@@ -87,6 +89,7 @@ Before each step is executed, a message would be printed indicating the progress
 ```
 python main_cell.py [-c CONFIG] [-s START]
 
+'
 optional arguments:
 -s {1,2,3}            The start step of Higashi program. Can be used to continue Higashi 
                       training if interrupted before. 1,2,3 stands for the following steps: 
@@ -99,6 +102,7 @@ optional arguments:
 
 required arguments:
 -c CONFIG             The path to the configuration JSON file that you created in the step 2
+'
 ```
 
 **Extra Notes: **
