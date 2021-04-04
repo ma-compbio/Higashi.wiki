@@ -65,7 +65,7 @@ For all parameters below, when certain parameter is marked as ***Optional*** it 
 
 # Step 2: Data processing 
 Run the following commands to process the input data.
-```
+```bash
 cd Code
 python Process.py [-c CONFIG]
 
@@ -86,7 +86,7 @@ Before each step is executed, a message would be printed indicating the progress
 
 # Step 3: Train the Higashi model
 
-```
+```bash
 python main_cell.py [-c CONFIG] [-s START]
 
 '
