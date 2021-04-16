@@ -1,3 +1,7 @@
+# 2021-04-16
+- Feature update
+ - Higashi2Scool.py is now functioning properly. Will update the corresponding document soon.
+
 # 2021-04-01
 Thank [@tarak77](https://github.com/tarak77) for being the beta user of some of the new features and identifying bugs.
 - Feature update
