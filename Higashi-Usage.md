@@ -28,11 +28,11 @@ For all parameters below, when certain parameter is marked as ***Optional*** it 
 |  resolution_cell|int|***Required*** | Resolution for generate attributes of the cell nodes. Recommend to use 1Mb (data with lower coverage per cell) or 500Kb (data with higher coverage per cell). | 1000000
 |  local_transfer_range| int|***Required*** | Number of neighboring bins in 1D genomic distance to consider during imputation (similar to the window size of linear convolution) | 1
 |  dimensions|int| ***Required*** |Embedding dimensions | 64,
-| loss_mode | str |***Required*** |Train the model in classification or ranking (can be either classification or rank) | rank
+| loss_mode | str |***Required*** |Train the model in classification or ranking (can be either classification, rank, or zinb (zero-inflated negative binomial, **Recommended**)) | zinb
 | rank_thres |  int | ***Required*** |Difference of ground truth values that are larger than rank_thres would be considered as stable order.| 1
-| embedding_epoch | int | ***Optional***|Number of epochs to train to generate embeddings. When this parameters is not included, Higashi program would train 60 epochs in this period as default. | 60
-| no_nbr_epoch | int |***Optional***|Number of epochs to train Higashi without neighbor information. When this parameters is not included, Higashi program would train 45 epochs in this period as default. | 45
-| with_nbr_epoch | int |***Optional***| Number of epochs to train Higashi with neighbor information used. When this parameters is not included, Higashi program would train 30 epochs in this period as default. | 30
+| embedding_epoch | int | ***Optional***|Number of epochs to train to generate embeddings. When this parameters is not included, Higashi program would train 60 epochs in this period as default. | 80
+| no_nbr_epoch | int |***Optional***|Number of epochs to train Higashi without neighbor information. When this parameters is not included, Higashi program would train 45 epochs in this period as default. | 80
+| with_nbr_epoch | int |***Optional***| Number of epochs to train Higashi with neighbor information used. When this parameters is not included, Higashi program would train 30 epochs in this period as default. | 60
 
 **Note**: It takes different number of epochs for Higashi to converge on different datasets. All datasets we tested in the paper takes less than 60 epochs. Also, Higashi saves trained embeddings every epoch (the location can be found [here](https://github.com/ma-compbio/Higashi/wiki/Output-of-Higashi-main)). When you see that the embeddings give satisfying results, feel free the stop the Higashi program. And then start it again with the option `-s 2` (See detailed explanation of this option in [Step 3](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-3-train-the-higashi-model)). Higashi would load the trained model from last time and continue training to save time.  
 
@@ -43,8 +43,9 @@ For all parameters below, when certain parameter is marked as ***Optional*** it 
 |  impute_list| int| ***Required*** |List of chromosome to impute (must appear in the chrom list above)|["chr1"]
 |  minimum_distance|int| ***Required*** |Minimum genomic distance between a pair of genomc bins to impute (bp) | 1000000
 |  maximum_distance|int|  ***Required*** |Maximum genomic distance between a pair of genomc bins to impute (bp, -1 represents no constraint)| -1
-|  neighbor_num| int| ***Required*** |Number of neighboring cells to incorporate when making imputation | 5
+|  neighbor_num| int| ***Required*** |Number of neighboring cells to incorporate when making imputation, the hyperparameter `k` in the manuscript | 5
 | correct_be_impute | bool | ***Optional***| Whether taking batch effects into account and try to remove batch effects when imputing. When set as true, `batch_id` parameter must be included. | false
+| impute_verbose | int | ***Optional***| Verbosity level of imputation process. When set as a positive int $n$, the program will print information every $n$ cells. When set as 0 or negative int, the program won't print the information. When not included, it will be set as 10 by default. | 10
 
 
 ## Computational resources related parameters
