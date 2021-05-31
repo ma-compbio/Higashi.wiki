@@ -4,7 +4,7 @@
 - h5py (tested on 2.10.0)
 - numpy (tested on 1.19.2)
 - pandas (tested on 1.1.3)
-- pytorch (tested on 1.4.0)
+- pytorch (>= 1.4.0)
 - [fbpca](https://github.com/facebookarchive/fbpca) (tested on 1.0.0)
 - scikit-learn (tested on 0.23.2)
 - tqdm (tested on 4.50.2)
