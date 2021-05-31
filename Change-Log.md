@@ -1,3 +1,17 @@
+# 2021-05-31
+- Major update
+  - Higashi now supports the ZINB (zero-inflated negative binomial) regression loss mode. It is recommended to use zinb instead of the ranking mode. Classification mode still works well on low-coverage datasets.
+  - File structure is redesigned with much less temporary file generated
+  - Runtime optimization, the training speed is optimized through parallelization on the graph construction
+  - Memory optimization, the memory usage is reduced by using dynamic graph construction
+  - Improvement on the imputation accuracy
+- Feature update
+  - Add the default behavior of Merge2Cool.py (merge all cells when not inputing a list)
+Thank [@zengguangjie](https://github.com/zengguangjie) for identifying bugs.
+- Bug fix
+  - Higashi now supports the latest pytorch version.
+  - When inputing one cell at a time, the program won't throw the exception now.
+  - The description and the behavior of the `neighbor_num` parameter is now consistent with the hyperparameter `k` described in the paper
 # 2021-04-16
 - Feature update
  - Higashi2Scool.py is now functioning properly. Will update the corresponding document soon.
