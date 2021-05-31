@@ -73,6 +73,7 @@ required arguments:
                       2. The list contains the group information, e.g. [GM12878, K562, ..., K562]. 
                       When doing so, the imputation results of cells from each group would be selected, 
                       merged and saved in files such as {OUTPUT}_GM12878.cool, etc.
+                      3. If this parameter is not passed, the program will create the merged imputed contact maps of all cells by default.
 -t {selected, group}  `selected` represents the first way of specifying cells of interest, while `group` 
                       represents the second way.
 '
