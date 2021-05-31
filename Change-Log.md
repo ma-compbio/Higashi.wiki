@@ -7,6 +7,7 @@
   - Improvement on the imputation accuracy
 - Feature update
   - Add the default behavior of Merge2Cool.py (merge all cells when not inputing a list)
+
 Thank [@zengguangjie](https://github.com/zengguangjie) for identifying bugs.
 - Bug fix
   - Higashi now supports the latest pytorch version.
