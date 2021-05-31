@@ -71,3 +71,5 @@ required arguments:
 
 
 The code would generate a file `cpg_density.txt` at the `Code/` folder, which can be directly used as the `{CALIB_FILE}` in the above single cell A/B compartment calling algorithm.
+
+**Note:** Higashi also supports using the projection matrix calculated based on real bulk Hi-C instead of the pooled scHi-C contact maps. To do that, include the `bulk_path` parameter in the configuration file which records the path to the bulk Hi-C in the .mcool format. 
