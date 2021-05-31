@@ -20,13 +20,12 @@ This hdf5 file has a similar structure as the Cooler format.
  │   │   ├── chrom (vector size of k)
  │   │   ├── start (vector size of k)
  │   │   └── end (vector size of k)
+ │   ├── bulk (vector size of k, continuous value of insulation score of pooled imputed scHi-C)
  │   ├── cell 0 (vector size of k, continuous value of insulation score of cell 0)
  │   ├── ...
  │   └── cell N
- └── tads
- │   └── (same structure as insulation above)
- └── calib_tads
- └── └── (same structure as insulation above)
+ ├── tads (same structure as insulation above, without the "bulk", tads information is stored with a vector size of k, binary value indicating this bin is a tad or not )
+ └── calib_tads (same structure as tads above)
  
 ```
 
@@ -46,8 +45,11 @@ This hdf5 file has a similar structure as the Cooler format.
  │   │   ├── chrom (vector size of k)
  │   │   ├── start (vector size of k)
  │   │   └── end (vector size of k)
- │   ├── bulk (vector size of k, bulk compartment values)
+ │   ├── bulk (vector size of k, compartment values called on pooled raw scHi-C contact maps)
+ │   ├── real_bulk (vector size of k, compartment values called on true bulk Hi-C (Optional))
  │   ├── cell 0 (vector size of k, continuous single cell A/B compartment value for cell 0)
  │   ├── ...
- └── └── cell N
+ │   └── cell N
+ ├── compartment_raw (same structure as "compartment", stored the single cell compartment scores without normalization )
+ └── compartment_zscore (same structure as "compartment", stored the single cell compartment scores with z-score normalization )
 ```
