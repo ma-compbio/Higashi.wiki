@@ -21,7 +21,7 @@ The imputed matrices are saved with name `{chrom_name}_{embedding_name}_nbr_{k}_
 
 - The `{chrom_name}` is the chromosome name of the imputed maps.
 - The `{embedding_name}` is the parameter in the configuration file.
-- The `{k}` can be either 1 or the `{neighbor_num}` parameter specified in the configuration file. When `{k}=1`, it represents the imputation results without using any neighboring cell information. 
+- The `{k}` can be either 0 or the `{neighbor_num}` parameter specified in the configuration file. When `{k}=0`, it represents the imputation results without using any neighboring cell information. 
 
 The format of the imputed matrix is an hdf5 file with the structure
  ```
@@ -37,7 +37,7 @@ For instance
 ```python
 import h5py
 import numpy
-with h5py.File(os.path.join(temp_dir, "%s_%s_nbr_1_impute.hdf5" % (chrom, embedding_name)), "r") as impute_f:
+with h5py.File(os.path.join(temp_dir, "%s_%s_nbr_0_impute.hdf5" % (chrom, embedding_name)), "r") as impute_f:
     coordinates = impute_f['coordinates']
     xs, ys = coordinates[:, 0], coordinates[:, 1]
     size = int(np.max(ys)) + 1
