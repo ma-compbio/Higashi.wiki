@@ -1,7 +1,7 @@
 # 2021-05-31
 - Major update
   - Higashi now supports the ZINB (zero-inflated negative binomial) regression loss mode. It is recommended to use zinb instead of the ranking mode. Classification mode still works well on low-coverage datasets.
-  - File structure is redesigned with much less temporary file generated
+  - File structure is redesigned with much less temporary files generated
   - Runtime optimization, the training speed is optimized through parallelization on the graph construction
   - Memory optimization, the memory usage is reduced by using dynamic graph construction
   - Improvement on the imputation accuracy
