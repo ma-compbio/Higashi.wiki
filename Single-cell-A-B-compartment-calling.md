@@ -24,15 +24,16 @@ Please execute the following code:
 
 ```bash
 cd Code/
-python scCompartment.py [-c CONFIG] [--calib_file FILE] [--calib] [--neighbor]
+python scCompartment.py [-c CONFIG] [--calib_file FILE] [--calib] [--neighbor] [-o OUTPUT]
 
 '
 optional arguments:
--n, --neighbor        Call compartments on the imputed maps with neighboring cell information utilized.
 --calib_file FILE     The path to the calibration file (CG ratio, CpG density or bulk A/B compartment 
                       annotations etc.)
 --calib               Calibrate the sign of the called A/B compartments. When using this option the 
                       `calib_file` would be required. 
+-n, --neighbor        Call compartments on the imputed maps with neighboring cell information utilized.
+-o, --output          Output file name (stored in the `temp_dur`). (default: scTAD.hdf5)
 
 required arguments:
 -c CONFIG             The path to the configuration JSON file that you created in the step.
