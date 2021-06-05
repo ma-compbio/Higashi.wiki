@@ -4,7 +4,7 @@
   - File structure is redesigned with much less temporary files generated
   - Runtime optimization, the training speed is optimized through parallelization on the graph construction
   - Memory optimization, the memory usage is reduced by using dynamic graph construction
-  - Improvement on the imputation accuracy
+  - Improvement on the imputation accuracy, especially for bins with no captured contacts in the original scHi-C contact maps
 - Feature update
   - Add the default behavior of Merge2Cool.py (merge all cells when not inputing a list)
 
