@@ -7,6 +7,7 @@
   - Improvement on the imputation accuracy, especially for bins with no captured contacts in the original scHi-C contact maps
 - Feature update
   - Add the default behavior of Merge2Cool.py (merge all cells when not inputing a list)
+  - Add --output options for scTAD.py and scCompartment.py
 
 Thank [@zengguangjie](https://github.com/zengguangjie) for identifying bugs.
 - Bug fix
