@@ -65,12 +65,13 @@ Please execute the following code:
 
 ```bash
 cd Code/
-python scTAD.py [-c CONFIG] [--window_ins INS] [--window_tad TAD] [-o OUTPUT] --neighbor
+python scTAD.py [-c CONFIG] [--window_ins INS] [--window_tad TAD] [-o OUTPUT] [--neighbor]
 
 '
 optional arguments:
--n, --neighbor        Call TADs on the imputed maps with neighboring cell information utilized.
 -o, --output          Output file name (stored in the `temp_dur`). (default: scTAD.hdf5)
+-n, --neighbor        Call TADs on the imputed maps with neighboring cell information utilized.
+
 
 required arguments:
 -c CONFIG             The path to the configuration JSON file that you created in the step.
