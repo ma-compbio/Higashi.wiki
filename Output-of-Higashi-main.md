@@ -5,7 +5,7 @@ See tutorials for examples on how to use these output files.
 <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/PFC_embed.png" align="right"
      alt="embed" width="245">
 
-The single cell embeddings are saved with the name `{embedding_name}_0_origin.npy`, where the row order is consistent with the `cell_id` column of the input file `data.txt`
+The single cell embeddings are saved with the name `/embed/{embedding_name}_0_origin.npy`, where the row order is consistent with the `cell_id` column of the input file `data.txt`
 
 Besides the cell embeddings, the embeddings for the genomic bins are also saved with the name `{embedding_name}_{id}_origin.npy`. 
 
