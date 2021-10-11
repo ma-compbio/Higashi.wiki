@@ -8,7 +8,7 @@
    - [Configure the parameters](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-1-configure-the-running-parameters)
    - [Run Higashi processing code](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-2-data-processing)
    - [Run Higashi main program](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-3-train-the-higashi-model)
-   - [Runtime of Higashi](https://https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#runtime-of-higashi)
+   - [Runtime of Higashi](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#runtime-of-higashi)
 - [Output of Higashi-main](Output-of-Higashi-main)
 
 ## Higashi-analysis
