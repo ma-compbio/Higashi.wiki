@@ -1,6 +1,6 @@
 All these input files should be put under the same directory. The path to this directory will be needed when configure the input files (See details in [Usage](Higashi-Usage)). 
 1. `data.txt`, a tab separated file with the following columns: `['cell_id', 'chrom1', 'pos1', 'chrom2', 'pos2', 'count']` (headers should be included in the first row). The meaning for these columns are:
-    1. `cell_id`: (int), id for each cell, start from 0. Recommend to be continuous (0, 1, 2, ..., #cell - 1)
+    1. `cell_id`: (int), id for each cell, start from 0. Must be continuous (0, 1, 2, ..., #cell - 1). The order of its appearance does not need to be sorted in the file.
     2. `chrom1`: (str), chromosome name for fragment 1
     3. `pos1`: (int), location for fragment 1
     4. `chrom2`: (str), chromosome name for fragment 2
