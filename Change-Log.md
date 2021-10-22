@@ -1,3 +1,8 @@
+# 2021-10-22
+- Major update
+  - Add support for the list of contact pairs format (consistent with scHiCluster).
+  
+
 # 2021-05-31
 - Major update
   - Higashi now supports the ZINB (zero-inflated negative binomial) regression loss mode. It is recommended to use zinb instead of the ranking mode. Classification mode still works well on low-coverage datasets.
