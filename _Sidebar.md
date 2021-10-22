@@ -34,3 +34,4 @@
 - [[Change log]]
 - FAQ
 - [[Citing Higashi]]
+- [[List of scHi-C datasets]]
