@@ -1,5 +1,8 @@
 All these input files should be put under the same directory. The path to this directory will be needed when configure the input files (See details in [Usage](Higashi-Usage)). 
-1. `data.txt`, a tab separated file with the following columns: `['cell_id', 'chrom1', 'pos1', 'chrom2', 'pos2', 'count']` (headers should be included in the first row). The meaning for these columns are:
+
+1. scHi-C dataset. The dataset can be provided to the program in **either** of the format, and specify how it is provided in the configuration file. (See details in [Usage](Higashi-Usage)). 
+
+* **"higashi_v1" format**: `data.txt`, a tab separated file with the following columns: `['cell_id', 'chrom1', 'pos1', 'chrom2', 'pos2', 'count']` (headers should be included in the first row). The meaning for these columns are:
     1. `cell_id`: (int), id for each cell, start from 0. Must be continuous (0, 1, 2, ..., #cell - 1). The order of its appearance does not need to be sorted in the file.
     2. `chrom1`: (str), chromosome name for fragment 1
     3. `pos1`: (int), location for fragment 1
@@ -9,8 +12,11 @@ All these input files should be put under the same directory. The path to this d
 
 The old `cell_name` column is deprecated due to redundancy. The corresponding info can be included in the `label_info.pickle`.
 
+* **"higashi_v1" format**: `filelist.txt`, a list of files that corresponds to the contact pair files. Each contact pair file correspond to one single cell, and is stored in the tab-delimited format. Each file must include the following columns ['chrom1', 'pos1', 'chrom2', 'pos2']. The 'count' column is optional, and when not provided would be assumed as 1. The header of each file is optional, and must be specified in the configuration file. (See details in [Usage](Higashi-Usage)). 
+
   <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/cell_name.png" align="right"
      alt="logo" width="400">
+
 2. `label_info.pickle`, a python pickle file of a dictionary storing labeled information of cells. If there is no labeled information, please create an empty dictionary in python and save it as a pickle. An example of the structure of the dictionary and how to save it as the pickle:
 
   ```python
@@ -24,7 +30,7 @@ The old `cell_name` column is deprecated due to redundancy. The corresponding in
   }
   pickle.dump(label_info, output_label_file)
   ``` 
-   The order of the labeled vector should be consistent with the `cell_id` column of the `data.txt`
+   The order of the labeled vector should be consistent with the `cell_id` column of the `data.txt` or the order of the `filelist.txt`
 
 **Note:** the key name `cell_name_higashi` is preserved for the specific purpose of associating `cell_id` to the cell name. The corresponding info would now be displayed in the Higashi_vis. (See demo at the right hand side):
 
