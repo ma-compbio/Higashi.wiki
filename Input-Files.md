@@ -12,7 +12,7 @@ All these input files should be put under the same directory. The path to this d
 
 The old `cell_name` column is deprecated due to redundancy. The corresponding info can be included in the `label_info.pickle`.
 
-* **"higashi_v1" format**: `filelist.txt`, a list of files that corresponds to the contact pair files. Each contact pair file correspond to one single cell, and is stored in the tab-delimited format. Each file must include the following columns ['chrom1', 'pos1', 'chrom2', 'pos2']. The 'count' column is optional, and when not provided would be assumed as 1. The header of each file is optional, and must be specified in the configuration file. (See details in [Usage](Higashi-Usage)). 
+* **"higashi_v2" format**: `filelist.txt`, a list of files that corresponds to the contact pair files. Each contact pair file correspond to one single cell, and is stored in the tab-delimited format. Each file must include the following columns ['chrom1', 'pos1', 'chrom2', 'pos2']. The 'count' column is optional, and when not provided would be assumed as 1. The header of each file is optional, and must be specified in the configuration file. (See details in [Usage](Higashi-Usage)). 
 
   <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/cell_name.png" align="right"
      alt="logo" width="400">
