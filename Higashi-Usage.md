@@ -3,6 +3,8 @@ All customizable parameters are stored in a JSON config file. The path to this J
 
 For all parameters below, when certain parameter is marked as ***Optional*** it means you can left those parameters out when they are not applicable.
 
+For examples of the configuration JSON file, see the tutorials linked in this wiki.
+
 ## Input data related parameters
 
 | params       |Type | Required/Optional | description                  | example                   |
@@ -113,26 +115,4 @@ required arguments:
 **Extra Notes: **
 Higashi saves parameters of the model and embeddings every 5 epochs, the user can check if the embeddings look good in the process. For instance, the user is not sure how many epochs would Higashi converges on their new dataset and set the `embedding_epoch` as 120 just to be on the safe side. During the training process, the user find that the embeddings converge at around epoch 58. Instead of waiting for 120 epochs to finish, one can just wait till the model finished the 60 epoch (as the model saves parameter every 5 epochs), and interrupt the Higashi program. Then the user can restart Higashi with the option `-s 2` to load pre-trained model and skip the first embedding generation training stage.
 
-
-# Runtime of Higashi
-
-The runtime analysis was carried out on a Linux machine with 8 NVIDIA RTX 2080 Ti GPU cards, a 16-core Intel Xeon Silver 4110 CPU, and 252GB memory. 
-The batch size is set as 192.
-Since the number of hyperedges varies across different datasets, we use the operation time per 1000 batches as the unit for measuring the runtime.
-For simplicity, we refer to 1000 batches as one epoch, which is different from the conventional definition where one iteration over the whole training dataset is one epoch.
-For the reported runtime, the Higashi program is set to use all available CPU cores and one GPU card during training.
-It is also set to not use parallel imputation although for smaller datasets one GPU card could fit multiple Higashi models.
-The runtime of the core operations of Higashi is reported in the table here.
-
-|Operation | Average runtime |
-| --- | ---|
-|Training without cd-GNN |  61.3s / epoch  |
-|Training with cd-GNN ($k=0$) |  95.2s / epoch |
-|Training with cd-GNN ($k=4$, fast mode) | 109.6s / epoch  |
-|Training with cd-GNN ($k=4$, memory saving mode) | 221.4s / epoch |
-|Imputation (1Mb resolution, hg38, autosomal chromosomes)| 0.2s / cell  |
-|Imputation (500Kb resolution, hg38, autosomal chromosomes) | 0.8s / cell  |
-|Imputation (100Kb resolution, hg38, autosomal chromosomes) | 21.3s / cell  |
-|Imputation (50Kb resolution, hg38, autosomal chromosomes) | 76.8s / cell  |
-         
 
