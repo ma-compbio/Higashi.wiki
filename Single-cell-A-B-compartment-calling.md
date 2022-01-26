@@ -23,7 +23,7 @@ Please execute the following code:
 
 
 ```bash
-cd Code/
+cd higashi/
 python scCompartment.py [-c CONFIG] [--calib_file FILE] [--calib] [--neighbor] [-o OUTPUT]
 
 '
