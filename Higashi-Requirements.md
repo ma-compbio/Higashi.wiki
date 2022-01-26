@@ -33,7 +33,7 @@
 1. Install pytorch with CUDA support when applicable
 2. `conda install -c ruochiz higashi`
 
-If you run into any error when installing Higashi with conda, please describe your OS system, conda version, python, pytorch version with submitting the issue. Higashi can still be used by installing it in Method 1 and using it in the CLI command.
+If you run into any error when installing Higashi with conda, please describe your OS system, conda version, python, pytorch version when submitting the issue. Higashi can still be installed with Method 1 and used in CLI style.
 
  
 Quick start:
