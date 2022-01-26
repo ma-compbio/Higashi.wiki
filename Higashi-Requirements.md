@@ -1,3 +1,18 @@
+# Installation
+There are two ways of using Higashi. The first one is clone the repo and run Higashi program by running `python ....py` (referred to as Higashi-CLI). The second one allows including Higashi in your custom scripts or using it with jupyter notebook by wrapping all Higashi functions in a python Class (referred to as Higashi-API).
+
+## Method 1: for Higashi-CLI & Higashi-API
+1. Install all the dependencies listed below
+2. `git clone https://github.com/ma-compbio/Higashi/`
+3. Run Higashi.
+4. If you want to use Higashi in API style, put the `higashi` directory of this repo under your project directory
+
+## Method 2: for Higashi-API
+1. Install pytorch with CUDA support when applicable
+2. `conda install -c ruochiz higashi`
+
+If you run into any error when installing Higashi with conda, please describe your OS system, conda version, python, pytorch version when submitting the issue. 
+
 # Requirements
 **Higashi**
 - Python (>=3.5.0, tested on 3.7.9)
@@ -23,17 +38,7 @@
 - cachetools (tested on 4.1.1) (**Optional** if you select the same cell in a short period of time, cachetools would display the cached image instead of rendering a new one. )
 - [cmocean](https://github.com/matplotlib/cmocean) (**Optional** for beautiful cmaps.)
 
-# Installation
-## Method 1:
-1. Install all the dependencies listed above
-2. `git clone https://github.com/ma-compbio/Higashi/`
-3. Run Higashi.
 
-## Method 2:
-1. Install pytorch with CUDA support when applicable
-2. `conda install -c ruochiz higashi`
-
-If you run into any error when installing Higashi with conda, please describe your OS system, conda version, python, pytorch version when submitting the issue. Higashi can still be installed with Method 1 and used in CLI style.
 
  
 Quick start:
