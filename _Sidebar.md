@@ -28,6 +28,8 @@
   - [[Other components]]
 
 # Tutorials
+- [4DN sci-Hi-C (Kim et al.)](https://github.com/ma-compbio/Higashi/blob/main/tutorials/4DN_sci-Hi-C_Kim%20et%20al.ipynb)
+- [Ramani et al.](https://github.com/ma-compbio/Higashi/blob/main/tutorials/Ramani%20et%20al.ipynb)
 
 # General
 - [[Known issues]]
