@@ -10,6 +10,7 @@
     - new dataloader scheme
     - move some of the data processing to Process.py
     - using multiprocessing cpu to deal with sparse coo matrix generation
+  - The `Code` dir is renamed to `higashi` for future build of conda packages
 
 - Feature update
   - automatic batch size selection, which improves performance on large datasets (large number of cells or high resolutions)
