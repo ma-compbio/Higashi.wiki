@@ -8,8 +8,8 @@
    - [Configure the parameters](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-1-configure-the-running-parameters)
    - [Run Higashi processing code](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-2-data-processing)
    - [Run Higashi main program](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#step-3-train-the-higashi-model)
-   - [Runtime of Higashi](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage#runtime-of-higashi)
 - [Output of Higashi-main](Output-of-Higashi-main)
+- [Runtime of Higashi](Runtime-of-Higashi)
 
 ## Higashi-analysis
 - [[Single cell TAD calling]]
