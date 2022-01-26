@@ -64,7 +64,7 @@ Together, we alternate between optimizing the shared boundary set `B*={b*_k}` an
 Please execute the following code:
 
 ```bash
-cd Code/
+cd higashi/
 python scTAD.py [-c CONFIG] [--window_ins INS] [--window_tad TAD] [-o OUTPUT] [--neighbor]
 
 '
