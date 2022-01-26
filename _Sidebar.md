@@ -11,8 +11,8 @@
 - [Usage (API)](Higashi-Usage-API)
    - [Prepare the input files](Input-Files)
    - [Configure the parameters](Higashi-config)
-   - [Run Higashi processing code](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage-API#step-2-data-processing)
-   - [Run Higashi main program](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage-API#step-3-train-the-higashi-model)
+   - [Run Higashi processing code](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage-API#data-processing)
+   - [Run Higashi main program](https://github.com/ma-compbio/Higashi/wiki/Higashi-Usage-API#train-the-higashi-model)
 - [Output of Higashi-main](Output-of-Higashi-main)
 - [Runtime of Higashi](Runtime-of-Higashi)
 
