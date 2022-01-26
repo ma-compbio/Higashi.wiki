@@ -10,7 +10,7 @@ The directory structure should be
 ```
  .
  ├── Higashi
- │   ├── Code
+ │   ├── higashi
  │   └── config_dir
  └──     └── visual_config.JSON
 ```
@@ -29,7 +29,7 @@ where `{PATH1}`, `{PATH2}` is the path to the Higashi configuration files that i
 
 After configuring the parameters, just run the following commands
 ```bash
-cd Code
+cd higashi
 bokeh serve --port={PORT} --address=0.0.0.0 --allow-websocket-origin=*:{PORT} Higashi_vis/
 ```
 If more than one user would be visiting the site at the same time, please also include `--num-procs {NUM}` here such that the server can handle multiple process at the same time.
