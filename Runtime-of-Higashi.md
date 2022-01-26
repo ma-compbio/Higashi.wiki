@@ -1,5 +1,4 @@
-# Runtime of Higashi
-## Runtime of current Higashi
+## Runtime of the latest Higashi
 The batch size is not automatically chosen as `int(256 * max((1000000 / hic_resolution), 1) * max(cell_number / 6000, 1))`. 
 We are still working on the benchmarking of Higashi runtime (2022/01/26). 
 
