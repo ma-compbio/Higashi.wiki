@@ -1,8 +1,6 @@
 # 2022-1-25
 - Roadmap
-  - build packages for Pypi & Anaconda
   - Migrates the Old API to the new ones
-  - Tutorials
 
 - Major update
   - Speed improvement for model training enabled by:
@@ -11,6 +9,8 @@
     - move some of the data processing to Process.py
     - using multiprocessing cpu to deal with sparse coo matrix generation
   - The `Code` dir is renamed to `higashi` for future build of conda packages
+  - Higashi is now on conda: `conda install -c ruochiz higashi`
+  - Add tutorials for 4DN sci-Hi-C (Kim et al.) and Ramani et al.
 
 - Feature update
   - automatic batch size selection, which improves performance on large datasets (large number of cells or high resolutions)
