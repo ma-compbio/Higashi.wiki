@@ -1,4 +1,4 @@
-# Step 2: Data processing 
+# Data processing 
 Run the following commands to process the input data.
 ```bash
 cd higashi
@@ -19,7 +19,7 @@ This script will finish the following tasks:
 
 Before each step is executed, a message would be printed indicating the progress, which helps the debugging process.
 
-# Step 3: Train the Higashi model
+# Train the Higashi model
 
 ```bash
 python main_cell.py [-c CONFIG] [-s START]
