@@ -1,13 +1,15 @@
 # Installation
-There are two ways of using Higashi. The first one is clone the repo and run Higashi program by running `python ....py` (referred to as Higashi-CLI). The second one allows including Higashi in your custom scripts or using it with jupyter notebook by wrapping all Higashi functions in a python Class (referred to as Higashi-API).
+There are two ways of using Higashi:
+1. clone the repo and run Higashi program by running `python ....py` (referred to as Higashi(CLI)).
+2. use higashi as a package which allows you to include Higashi in your custom scripts or use it with jupyter notebook by wrapping all Higashi functions in a python class (referred to as Higashi(API)).
 
-## Method 1: for Higashi-CLI & Higashi-API
+## Method 1: for Higashi(CLI) & Higashi(API)
 1. Install all the dependencies listed below
 2. `git clone https://github.com/ma-compbio/Higashi/`
 3. Run Higashi.
 4. If you want to use Higashi in API style, put the `higashi` directory of this repo under your project directory
 
-## Method 2: for Higashi-API
+## Method 2: for Higashi(API)
 1. Install pytorch with CUDA support when applicable
 2. `conda install -c ruochiz higashi`
 
