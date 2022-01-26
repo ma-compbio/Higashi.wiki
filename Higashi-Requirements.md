@@ -24,9 +24,18 @@
 - [cmocean](https://github.com/matplotlib/cmocean) (**Optional** for beautiful cmaps.)
 
 # Installation
+## Method 1:
 1. Install all the dependencies listed above
 2. `git clone https://github.com/ma-compbio/Higashi/`
-3. Run Higashi. 
+3. Run Higashi.
+
+## Method 2:
+1. Install pytorch with CUDA support when applicable
+2. `conda install -c ruochiz higashi`
+
+If you run into any error when installing Higashi with conda, please describe your OS system, conda version, python, pytorch version with submitting the issue. Higashi can still be used by installing it in Method 1 and using it in the CLI command.
+
+ 
 Quick start:
   - [[Input Files]]
   - [[Higashi Usage]]
