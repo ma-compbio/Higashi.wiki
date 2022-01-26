@@ -71,7 +71,7 @@ For all parameters below, when certain parameter is marked as ***Optional*** it 
 # Step 2: Data processing 
 Run the following commands to process the input data.
 ```bash
-cd Code
+cd higashi
 python Process.py [-c CONFIG]
 
 '
