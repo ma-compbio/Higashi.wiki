@@ -1,3 +1,23 @@
+# 2022-1-25
+- Roadmap
+  - build packages for Pypi & Anaconda
+  - Migrates the Old API to the new ones
+  - Tutorials
+
+- Major update
+  - Speed improvement for model training enabled by:
+    - remove implicit csr_matrix generation
+    - new dataloader scheme
+    - move some of the data processing to Process.py
+    - using multiprocessing cpu to deal with sparse coo matrix generation
+
+- Feature update
+  - automatic batch size selection, which improves performance on large datasets (large number of cells or high resolutions)
+  - new Higashi_Wrapper.py which allows running Higashi in jupyter notebook or custom scripts. 
+
+- Bug fix
+  - fix Inf numbers in sqrt_norm() function
+
 # 2021-10-22
 - Major update
   - Add support for the list of contact pairs format (consistent with scHiCluster).
