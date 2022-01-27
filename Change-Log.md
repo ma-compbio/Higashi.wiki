@@ -1,6 +1,6 @@
 # 2022-1-25
 - Roadmap
-  - Migrates the Old API to the new ones
+  - Complete the API of all the CLI functions
 
 - Major update
   - Speed improvement for model training enabled by:
