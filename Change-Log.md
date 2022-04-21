@@ -1,3 +1,6 @@
+# 2022-4-20
+- Conda install now supports all platform
+
 # 2022-1-25
 - Roadmap
   - Complete the API of all the CLI functions
