@@ -32,6 +32,20 @@
   - [[Contact map style configuration]]
   - [[Other components]]
 
+## Fast-Higashi
+- [Input files](Input-Files-FH)
+- [Usage (API)](Fast-Higashi-Usage)
+   - [Prepare the input files](Input-Files-FH)
+   - [Configure the parameters](Configure-the-parameters-FH)
+   - [Run Fast-Higashi processing code]
+   - [Run Fast-Higashi main program]
+- [Output of Fast-Higashi](Output-of-Fast-Higashi)
+  - [Direct analysis of Fast-Higashi]
+  - [Fast-Higashi initialized Higashi]
+- [Runtime of Fast-Higashi](Runtime-of-Fast-Higashi)
+
+
+
 # Tutorials
 - [4DN sci-Hi-C (Kim et al.)](https://github.com/ma-compbio/Higashi/blob/main/tutorials/4DN_sci-Hi-C_Kim%20et%20al.ipynb)
 - [Ramani et al.](https://github.com/ma-compbio/Higashi/blob/main/tutorials/Ramani%20et%20al.ipynb)
