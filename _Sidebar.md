@@ -37,8 +37,8 @@
 - [Usage (API)](Fast-Higashi-Usage)
    - [Prepare the input files](Input-Files)
    - [Configure the parameters](Configure-the-parameters-for-Fast-Higashi)
-   - [Run Fast-Higashi processing code] (https://github.com/ma-compbio/Higashi/wiki/Fast-Higashi-Usage#data-processing)
-   - [Run Fast-Higashi main program] (https://github.com/ma-compbio/Higashi/wiki/Fast-Higashi-Usage#run-the-model)
+   - [Run Fast-Higashi processing code](https://github.com/ma-compbio/Higashi/wiki/Fast-Higashi-Usage#data-processing)
+   - [Run Fast-Higashi main program](https://github.com/ma-compbio/Higashi/wiki/Fast-Higashi-Usage#run-the-model)
 - [Fast-Higashi initialized Higashi (Under construction)]
 - [Runtime of Fast-Higashi](Runtime-of-Fast-Higashi)
 
