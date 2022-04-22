@@ -13,8 +13,6 @@ This function will finish the following tasks:
 - generate a dictionary that'll map genomic bin loci to the node id.
 - extract data from the data.txt and turn that into the format of hyperedges (triplets)
 - create contact maps based on sparse scHi-C for visualization, baseline model, and generate node attributes
-- **(Optional)** run linear convolution + random-walk-with-restart (scHiCluster) to impute the contact maps as baseline and visualization
-- **(Optional)** process co-assayed signals
 
 The above function is also equivalent to 
 ```python
@@ -41,9 +39,19 @@ model = FastHigashi(config_path=config_path,
 # Pack from sparse mtx to tensors
 model.prep_dataset()
 ```
-Meaning of the parameters:
 
-
+```bash
+**required arguments:**
+config_path           The path to the configuration JSON file that you created.
+path2input_cache      The path to the directory where the cached tensor file will be stored
+path2result_dir       The path to the directory where the cached tensor file will be stored
+off_diag              Maximum No of diagonals to consider. When set as 100, the 0-100th diagonal would be considered
+filter                Whether only use cells that pass the quality control standard to learn the meta-interactions, and then infers the embeddings for the result of the cells. (Works better for datasets where the contacts per cell metrics vary drastically)
+do_conv               Whether use linear convolution or not
+do_rwr                Whether use partial random walk with restart or not
+do_col                Whether use sqrt_vc normalization or not (recommended to be False), the program would automatically uses it when needed
+no_col                Whether force the program to not use sqrt_vc normalization (recommended to be False), the program would automatically uses it when needed
+```
 
 
 # Run the model
@@ -55,6 +63,13 @@ model.run_model(dim1=.6,
                 extra="")
 ```
 
+```bash
+**required arguments:**
+dim1           The scaling factor to calculate the chromosome specific embeddings. For a chromosome with n bins, studied at a resolution of xbp, its chromosome specific embedding size will be int(dim1 * n * x / 1000000)
+rank           Size of the meta-embedding size (embeddings shared across all chromosomes)
+n_iter_parafac Number of iterations for parafac within each Fast-Higashi iteration
+extra          Extra annotation strings when saving the results
+```
 # Get the results
 
 ```python
