@@ -33,7 +33,7 @@
   - [[Other components]]
 
 ## Fast-Higashi
-- [Input files](Input-Files-FH)
+- [Input files](Input-Files)
 - [Usage (API)](Fast-Higashi-Usage)
    - [Prepare the input files](Input-Files-FH)
    - [Configure the parameters](Configure-the-parameters-FH)
