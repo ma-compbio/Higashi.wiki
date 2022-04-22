@@ -1,3 +1,4 @@
+**Both Higashi and Fast-Higashi supports the same input file format.**
 All these input files should be put under the same directory. The path to this directory will be needed when configure the input files (See details in [Usage](Higashi-Usage)). 
 
 1. scHi-C dataset. The dataset can be provided to the program in **either** of the format, and specify how it is provided in the configuration file. (See details in [Usage](Higashi-Usage)). 
