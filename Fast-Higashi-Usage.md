@@ -85,7 +85,8 @@ embedding = model.fetch_cell_embedding(final_dim=256)
 Fetch the embeddings, the `final_dim` argument should be something equal or smaller than the `rank` parameter when running the Fast-Higashi program.
 
 
-# ***Optional*** Simple correction of the batch effects / read coverage bias
+# (Optional!!!) Simple correction of the batch effects
+
 ```python
 embedding_correct = model.correct_batch_linear(embedding=embedding, 
                                                var_to_regress=model.cell_feats1)
