@@ -36,7 +36,7 @@
 - [Input files](Input-Files)
 - [Usage (API)](Fast-Higashi-Usage)
    - [Prepare the input files](Input-Files)
-   - [Configure the parameters](Configure the parameters for Fast-Higashi)
+   - [Configure the parameters](Configure-the-parameters-for-Fast-Higashi)
    - [Run Fast-Higashi processing code]
    - [Run Fast-Higashi main program]
 - [Output of Fast-Higashi](Output-of-Fast-Higashi)
