@@ -45,12 +45,17 @@ model.prep_dataset()
 config_path           The path to the configuration JSON file that you created.
 path2input_cache      The path to the directory where the cached tensor file will be stored
 path2result_dir       The path to the directory where the cached tensor file will be stored
-off_diag              Maximum No of diagonals to consider. When set as 100, the 0-100th diagonal would be considered
-filter                Whether only use cells that pass the quality control standard to learn the meta-interactions, and then infers the embeddings for the result of the cells. (Works better for datasets where the contacts per cell metrics vary drastically)
+off_diag              Maximum No of diagonals to consider. When set as 100, the 0-100th diagonal would 
+                      be considered
+filter                Whether only use cells that pass the quality control standard to learn the meta-interactions, 
+                      and then infers the embeddings for the result of the cells. (Works better for 
+                      datasets where the contacts per cell metrics vary drastically)
 do_conv               Whether use linear convolution or not
 do_rwr                Whether use partial random walk with restart or not
-do_col                Whether use sqrt_vc normalization or not (recommended to be False), the program would automatically uses it when needed
-no_col                Whether force the program to not use sqrt_vc normalization (recommended to be False), the program would automatically uses it when needed
+do_col                Whether use sqrt_vc normalization or not (recommended to be False), the program 
+                      would automatically uses it when needed
+no_col                Whether force the program to not use sqrt_vc normalization (recommended to be 
+                      False), the program would automatically uses it when needed
 ```
 
 
@@ -65,7 +70,9 @@ model.run_model(dim1=.6,
 
 ```bash
 **required arguments:**
-dim1           The scaling factor to calculate the chromosome specific embeddings. For a chromosome with n bins, studied at a resolution of xbp, its chromosome specific embedding size will be int(dim1 * n * x / 1000000)
+dim1           The scaling factor to calculate the chromosome specific embeddings. For a chromosome 
+               with n bins, studied at a resolution of xbp, its chromosome specific embedding size 
+               will be int(dim1 * n * x / 1000000)
 rank           Size of the meta-embedding size (embeddings shared across all chromosomes)
 n_iter_parafac Number of iterations for parafac within each Fast-Higashi iteration
 extra          Extra annotation strings when saving the results
@@ -75,4 +82,14 @@ extra          Extra annotation strings when saving the results
 ```python
 embedding = model.fetch_cell_embedding(final_dim=256)
 ```
+Fetch the embeddings, the `final_dim` argument should be something equal or smaller than the `rank` parameter when running the Fast-Higashi program.
+
+
+# ***Optional*** Simple correction of the batch effects / read coverage bias
+```python
+embedding_correct = model.correct_batch_linear(embedding=embedding, 
+                                               var_to_regress=model.cell_feats1)
+```
+
+Linear correction of the batch effects or read coverage bias. `model.cell_feats1` stores the read count variable when initializing the instance and can be used for correction. You can also passes other variables to correct as numpy arrays.
 
