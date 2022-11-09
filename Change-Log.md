@@ -1,3 +1,11 @@
+# 2022-11-08
+- Major update
+ - Fast-Higashi with batch effects correction function by 
+   - normalizing the l1 sum of each diagonal per batch to be consistent with the bulk data (motivated by BandNorm/HiCCompare/MultiHiCCompare)
+   - normalizing coverage of each bin per batch to be consistent with the bulk data
+ - Update Fast_process.py enabled fast processing of scHi-C data for Fast-Higashi.
+
+
 # 2022-4-20
 - Conda install now supports all platform
 
