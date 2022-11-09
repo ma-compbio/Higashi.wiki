@@ -3,6 +3,8 @@
 ## Higashi processing (input data to sparse contact maps)
 Fast-Higashi shares the same set of input as Higashi, and thus uses the same code to parse them. 
 
+### If you plan to run Higashi later **or** your input format is “higashi_v1” (big `data.txt` table)
+
 Run the following commands to process the input data (only needs to be run once). 
 ```python
 from higashi.Higashi_wrapper import Higashi
@@ -22,6 +24,14 @@ higashi_model.create_matrix()
 ```
 Before each step is executed, a message would be printed indicating the progress, which helps the debugging process.
 
+### If you plan to run Fast-Higashi only **and** your input format is “higashi_v2” (individual contact pairs per cell)
+
+Use the `Fast_process.py` script under Higashi repo or Fast-Higashi repo. This is much much faster and would only do processing that's related to fast-higashi.
+
+```python
+python Fast_process.py -c {CONFIG_PATH}
+```
+
 ## Fast-Higashi only processing (sparse contact maps to sparse tensors)
 
 ```python
@@ -37,7 +47,7 @@ model = FastHigashi(config_path=config_path,
 	             do_col=False,
 	             no_col=False)
 # Pack from sparse mtx to tensors
-model.prep_dataset()
+model.prep_dataset(batch_norm=True)
 ```
 
 ```bash
@@ -50,12 +60,13 @@ off_diag              Maximum No of diagonals to consider. When set as 100, the 
 filter                Whether only use cells that pass the quality control standard to learn the meta-interactions, 
                       and then infers the embeddings for the result of the cells. (Works better for 
                       datasets where the contacts per cell metrics vary drastically)
-do_conv               Whether use linear convolution or not
-do_rwr                Whether use partial random walk with restart or not
+do_conv               Whether use linear convolution or not. (For high res data or low coverage data, set it to be true)
+do_rwr                Whether use partial random walk with restart or not (For most cases, True would not hurt)
 do_col                Whether use sqrt_vc normalization or not (recommended to be False), the program 
                       would automatically uses it when needed
 no_col                Whether force the program to not use sqrt_vc normalization (recommended to be 
                       False), the program would automatically uses it when needed
+batch_norm            Whether uses batch corrected normalization or not (recommended to be True)
 ```
 
 
@@ -80,12 +91,16 @@ extra          Extra annotation strings when saving the results
 # Get the results
 
 ```python
-embedding = model.fetch_cell_embedding(final_dim=256)
+embedding = model.fetch_cell_embedding(final_dim=256,
+                                       auto_correct=True,
+	                               restore_order=False)
 ```
 Fetch the embeddings, the `final_dim` argument should be something equal or smaller than the `rank` parameter when running the Fast-Higashi program.
+`auto_correct` argument means let the algorithm decide whether uses linear regression to correct sequence depths related bias or not.
+`restore_order` argument means whether to generate cell embeddings that is the same order as the input scHi-C data. By default, in Fast-Higashi cells would be sorted such that cells with good quality would be placed before those that don't pass quality check. Such order is usually not consistent with the input cell order. Set this as True, to generate cell embeddings that have the same order. 
 
 
-# (Optional!!!) Simple correction of the batch effects
+# (Optional!!!) Additional correction of the batch effects
 
 ```python
 embedding_correct = model.correct_batch_linear(embedding=embedding, 
