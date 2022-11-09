@@ -32,7 +32,7 @@
   - [[Contact map style configuration]]
   - [[Other components]]
 
-## Fast-Higashi
+# Fast-Higashi
 - [Input files](Input-Files)
 - [Usage (API)](Fast-Higashi-Usage)
    - [Prepare the input files](Input-Files)
