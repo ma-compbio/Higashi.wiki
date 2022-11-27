@@ -17,7 +17,7 @@
   </tr>
 
   <tr>
-    <td><a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Liu_mousehippo_500k.ipynb"> Liu et al. Nature 2022</a></td>
+    <td><a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Liu_mousehippo_500k.ipynb"> Liu et al. Nature 2021</a></td>
     <td><a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Lee_PFC_500k.ipynb"> Lee et al. Nature Methods 2019</a></td>
   </tr>
 <tr>
