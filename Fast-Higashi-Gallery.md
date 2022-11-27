@@ -1,8 +1,8 @@
 
 <table>
   <tr>
-    <td style="text-align:center">Tan et al. Cell 2021</td>
-    <td style="text-align:center">Tan et al. Cell 2021</td>
+    <td>Tan et al. Cell 2021</td>
+    <td>Tan et al. Cell 2021</td>
   </tr>
 <tr>
     <td><img src="https://github.com/ma-compbio/Higashi/blob/main/figs/gallery/tan1.png" width="480"></td>
