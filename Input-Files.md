@@ -13,7 +13,7 @@ All these input files should be put under the same directory. The path to this d
 
 The old `cell_name` column is deprecated due to redundancy. The corresponding info can be included in the `label_info.pickle`.
 
-* **"higashi_v2" format**: `filelist.txt`, a list of files that corresponds to the contact pair files. Each contact pair file correspond to one single cell, and is stored in the tab-delimited format. Each file must include the following columns ['chrom1', 'pos1', 'chrom2', 'pos2']. The 'count' column is optional, and when not provided would be assumed as 1. The header of each file is optional, and must be specified in the configuration file. (See details in [Usage](Higashi-Usage)). 
+* **"higashi_v2" format (recommended)**: `filelist.txt`, a list of files that corresponds to the contact pair files. Each contact pair file correspond to one single cell, and is stored in the tab-delimited format. Each file must include the following columns ['chrom1', 'pos1', 'chrom2', 'pos2']. The 'count' column is optional, and when not provided would be assumed as 1. The header of each file is optional, and must be specified in the configuration file. (See details in [Usage](Higashi-Usage)). 
 
   <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/cell_name.png" align="right"
      alt="logo" width="400">
@@ -31,7 +31,15 @@ The old `cell_name` column is deprecated due to redundancy. The corresponding in
   }
   pickle.dump(label_info, output_label_file)
   ``` 
-   The order of the labeled vector should be consistent with the `cell_id` column of the `data.txt` or the order of the `filelist.txt`
+   The order of the labeled vector should be consistent with the `cell_id` column of the `data.txt` or the order of the `filelist.txt`.
+
+If you have a pandas dataframe you can transform it into this label_info pickle by:
+```python
+import pickle
+output_label_file = open("label_info.pickle", "wb")
+label_info = {k:np.asarray(df[k]) for k in df.columns}
+pickle.dump(label_info, output_label_file)
+```
 
 **Note:** the key name `cell_name_higashi` is preserved for the specific purpose of associating `cell_id` to the cell name. The corresponding info would now be displayed in the Higashi_vis. (See demo at the right hand side):
 
