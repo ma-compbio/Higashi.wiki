@@ -14,7 +14,7 @@
 
 
 # 2022-4-20
-- Conda install now supports all platform
+- Conda install now supports all platform (Note on Nov 27, no it didn't work... still looking into options)
 
 # 2022-1-25
 - Roadmap
