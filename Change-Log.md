@@ -2,6 +2,7 @@
 - Add more tutorials on fast-higashi
 - Adjust Fast-Higashi API for more user-friendly usage.
 - Automatically adjust cpu thread for Fast-Higashi
+- Add the function to use ENCODE blacklist to filter out contacts
 
 # 2022-11-08
 - Major update
