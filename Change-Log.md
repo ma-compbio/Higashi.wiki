@@ -1,10 +1,15 @@
+# 2022-11-27
+- Add more tutorials on fast-higashi
+- Adjust Fast-Higashi API for more user-friendly usage.
+- Automatically adjust cpu thread for Fast-Higashi
+
 # 2022-11-08
 - Major update
- - Fast-Higashi with batch effects correction function by 
-   - normalizing the l1 sum of each diagonal per batch to be consistent with the bulk data (motivated by BandNorm/HiCCompare/MultiHiCCompare)
-   - normalizing coverage of each bin per batch to be consistent with the bulk data
- - Update Fast_process.py enabled fast processing of scHi-C data for Fast-Higashi.
- - Fast-Higashi memory consumption optimization by using int16/32 instead of long when appropriate. Cut-down memory usage by half.
+  - Fast-Higashi with batch effects correction function by 
+    - normalizing the l1 sum of each diagonal per batch to be consistent with the bulk data (motivated by BandNorm/HiCCompare/MultiHiCCompare)
+    - normalizing coverage of each bin per batch to be consistent with the bulk data
+  - Update Fast_process.py enabled fast processing of scHi-C data for Fast-Higashi.
+  - Fast-Higashi memory consumption optimization by using int16/32 instead of long when appropriate. Cut-down memory usage by at least half.
 
 
 # 2022-4-20
