@@ -33,8 +33,6 @@
   - [[Contact map style configuration]]
   - [[Other components]]
 
-## Higashi Tutorials
-
 
 # Fast-Higashi
 - [Input files](Input-Files)
