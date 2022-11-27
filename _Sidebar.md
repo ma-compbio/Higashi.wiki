@@ -34,8 +34,7 @@
   - [[Other components]]
 
 ## Higashi Tutorials
-- [4DN sci-Hi-C (Kim et al.)](https://github.com/ma-compbio/Higashi/blob/main/tutorials/4DN_sci-Hi-C_Kim%20et%20al.ipynb)
-- [Ramani et al.](https://github.com/ma-compbio/Higashi/blob/main/tutorials/Ramani%20et%20al.ipynb)
+
 
 # Fast-Higashi
 - [Input files](Input-Files)
@@ -47,7 +46,10 @@
 - [Fast-Higashi initialized Higashi (Under construction)]
 - [Runtime of Fast-Higashi](Runtime-of-Fast-Higashi)
 
-- [Fast-Higashi Tutorials](Fast-Higashi-Tutorials)
+# Tutorials
+- [Fast-Higashi Gallery](Fast-Higashi-Gallery)
+- [4DN sci-Hi-C (Kim et al.)](https://github.com/ma-compbio/Higashi/blob/main/tutorials/4DN_sci-Hi-C_Kim%20et%20al.ipynb)
+- [Ramani et al.](https://github.com/ma-compbio/Higashi/blob/main/tutorials/Ramani%20et%20al.ipynb)
 
 
 
