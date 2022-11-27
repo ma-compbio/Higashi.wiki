@@ -8,6 +8,8 @@ For examples of the configuration JSON file, see the tutorials linked in this wi
 | params       |Type | Required/Optional | description                  | example                   |
 |--------------|-----|-----|------------------------------|---------------------------|
 | resolution_fh| list | ***Required*** | The resolution of contact maps  | [500000]
+|  batch_id  | str | ***Optional*** |The name of the batch id information stored in `label_info.pickle`. The corresponding information would be used to remove batch effects | "batch id"
+| blacklist |str| ***Optional*** | Path of the ENCODE black file (https://github.com/Boyle-Lab/Blacklist). Will be used to filter out contacts | "/home/rzhang/Higashi/hg19-blacklist.v2.bed"
 
 
 ## Other parameters shared with Higashi
