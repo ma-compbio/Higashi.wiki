@@ -3,7 +3,7 @@
 ## Higashi processing (input data to sparse contact maps)
 Fast-Higashi shares the same set of input as Higashi, and thus uses the same code to parse them. 
 
-### If you plan to run Higashi later **or** your input format is “higashi_v1” (big `data.txt` table)
+### If you plan to run Higashi later
 
 Run the following commands to process the input data (only needs to be run once). 
 ```python
@@ -24,13 +24,11 @@ higashi_model.create_matrix()
 ```
 Before each step is executed, a message would be printed indicating the progress, which helps the debugging process.
 
-### If you plan to run Fast-Higashi only **and** your input format is “higashi_v2” (individual contact pairs per cell)
+### If you plan to run Fast-Higashi only (individual contact pairs per cell)
 
-Use the `Fast_process.py` script under Higashi repo or Fast-Higashi repo. This is much much faster and would only do processing that's related to fast-higashi.
+See next subsection (`model.fast_process_data()` part)
 
-```python
-python Fast_process.py -c {CONFIG_PATH}
-```
+
 
 ## Fast-Higashi only processing (sparse contact maps to sparse tensors)
 
@@ -46,6 +44,10 @@ model = FastHigashi(config_path=config_path,
 	             do_rwr=False,
 	             do_col=False,
 	             no_col=False)
+
+# Processing from contacts to sparse mtx
+model.fast_process_data()
+
 # Pack from sparse mtx to tensors
 model.prep_dataset(batch_norm=True)
 ```
@@ -58,16 +60,24 @@ path2result_dir       The path to the directory where the cached tensor file wil
 off_diag              Maximum No of diagonals to consider. When set as 100, the 0-100th diagonal would 
                       be considered
 filter                Whether only use cells that pass the quality control standard to learn the meta-interactions, 
-                      and then infers the embeddings for the result of the cells. (Works better for 
-                      datasets where the contacts per cell metrics vary drastically)
-do_conv               Whether use linear convolution or not. (For high res data or low coverage data, set it to be true)
-do_rwr                Whether use partial random walk with restart or not (For most cases, True would not hurt)
-do_col                Whether use sqrt_vc normalization or not (recommended to be False), the program 
+                      and then infers the embeddings for the result of the cells. 
+do_conv               Whether use linear convolution or not.
+do_rwr                Whether use partial random walk with restart or not
+do_col                Whether use sqrt_vc normalization or not, the program 
                       would automatically uses it when needed
-no_col                Whether force the program to not use sqrt_vc normalization (recommended to be 
-                      False), the program would automatically uses it when needed
-batch_norm            Whether uses batch corrected normalization or not (recommended to be True)
+no_col                Whether force the program to not use sqrt_vc normalization, the program would automatically uses it when needed
+batch_norm            Whether uses batch corrected normalization or not
 ```
+OK, how to select those important parameters:
+1. `filter` : recommended to be `True`, unless you found that there are little to None cells pass QC control (You'll see a printed line that summarize good cells, bad cells, total cells)
+2. `do_conv`: 
+    1. Does your data have similar coverage or contact pairs per cell to `Ramani et al.` and `Kim et al.`? If so, `True`
+    2. Are you running Fast-Higashi on resolution higher (bin size smaller) than 500kb? If so, `True`
+    3. Otherwise, False
+3. `do_rwr`: recommended to be `True`, but if you have high quality data (similar or higher contact pairs per cell than sn-m3c-seq human PFC data), test out `False` first, as it runs faster and sometimes gives better result at resolution lower or equal to 500kb.
+4. `do_col`: recommended to be `False`, this option exists for debugging purpose
+5. `no_col`: recommended to be `False`, this option exists for debugging purpose
+6. `batch_norm`: if you have `batch_id` provided in the configuration JSON file, set it to be `True`
 
 
 # Run the model
@@ -92,20 +102,33 @@ extra          Extra annotation strings when saving the results
 
 ```python
 embedding = model.fetch_cell_embedding(final_dim=256,
-                                       auto_correct=True,
 	                               restore_order=False)
 ```
 Fetch the embeddings, the `final_dim` argument should be something equal or smaller than the `rank` parameter when running the Fast-Higashi program.
-`auto_correct` argument means let the algorithm decide whether uses linear regression to correct sequence depths related bias or not.
 `restore_order` argument means whether to generate cell embeddings that is the same order as the input scHi-C data. By default, in Fast-Higashi cells would be sorted such that cells with good quality would be placed before those that don't pass quality check. Such order is usually not consistent with the input cell order. Set this as True, to generate cell embeddings that have the same order. 
 
 
 # (Optional!!!) Additional correction of the batch effects
 
 ```python
-embedding_correct = model.correct_batch_linear(embedding=embedding, 
-                                               var_to_regress=model.cell_feats1)
+model.correct_batch_linear(embedding=embedding, 
+                                               var_to_regress='exp')
 ```
 
-Linear correction of the batch effects or read coverage bias. `model.cell_feats1` stores the read count variable when initializing the instance and can be used for correction. You can also passes other variables to correct as numpy arrays.
+Linear correction of the batch effects or read coverage bias. var_to_regress should be the key name in the label_info.pickle file you provided that corresponds to variables / conditions of each file that will be regressed out. 
+
+# output format
+
+The embeddings are stored as a dictionary and can be retrieved by `embedding = model.embedding_storage` or the `embedding = model.fetch_cell_embedding`.
+
+By default it has the following keys: `'embed_raw', 'embed_l2_norm', 'embed_correct_coverage_fh', 'embed_l2_norm_correct_coverage_fh'`. These correspond to embeddings, embeddings after l2 normalization, embedding after linear correction of coverage, embedding after linear correction of coverage + l2 normalization.
+
+Now, if you run the optionally linear correction of additional variable 'abc', there will be two additional keys `'embed_correct_abc'` and `'embed_l2_norm_correct_abc'`. 
+
+So, for these many embeddings, which one to use?
+It is suggested to try `'embed_l2_norm'` or `'embed_l2_norm_correct_coverage_fh'`. 
+
+Although technically `'embed_l2_norm_correct_coverage_fh'` offers embeddings that are unbiased towards sequencing depths of cells, for some datasets, the cell type information is highly correlated with the sequencing depths. A simple regression would lead to much worse embedding results. This is caused by the non-orthogonality of biological variance and technical variance, and usually happens when two scHi-C libraries contain different (or even non-overlapping) cell types but also have different sequencing depths. Thus, it is suggested to test out both embeddings and see which gives more reasonable results.
+
+
 
