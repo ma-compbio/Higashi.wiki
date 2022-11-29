@@ -71,7 +71,7 @@ batch_norm            Whether uses batch corrected normalization or not
 OK, how to select those important parameters:
 1. `filter` : recommended to be `True`, unless you found that there are little to None cells pass QC control (You'll see a printed line that summarize good cells, bad cells, total cells)
 2. `do_conv`: 
-    1. Does your data have similar coverage or contact pairs per cell to `Ramani et al.` and `Kim et al.`? If so, `True`
+    1. Do your data have similar coverage or contact pairs per cell to `Ramani et al.` and `Kim et al.`? If so, `True`
     2. Are you running Fast-Higashi on resolution higher (bin size smaller) than 500kb? If so, `True`
     3. Otherwise, False
 3. `do_rwr`: recommended to be `True`, but if you have high quality data (similar or higher contact pairs per cell than sn-m3c-seq human PFC data), test out `False` first, as it runs faster and sometimes gives better result at resolution lower or equal to 500kb.
