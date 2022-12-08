@@ -2,6 +2,15 @@
 <table>
 <tr></tr>
 <tr>
+    <td colspan="2"><a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Tian_HumanBrain_500k.ipynb">Tian et al. biorxiv 2022</a></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="https://github.com/ma-compbio/Higashi/blob/main/figs/gallery/tian_500k.png" width="960">
+    <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/gallery/tian_exc_500k.png" width="960">
+    <img src="https://github.com/ma-compbio/Higashi/blob/main/figs/gallery/tian_Inh_500k.png" width="960"></td>
+  </tr>
+
+<tr>
     <td colspan="2"><a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Liu_mousehippo_500k.ipynb">Heffel et al. biorxiv 2022</a></td>
   </tr>
   <tr>
