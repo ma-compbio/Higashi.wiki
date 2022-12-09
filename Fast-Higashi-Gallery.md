@@ -2,7 +2,7 @@
 <table>
 <tr></tr>
 <tr>
-    <td colspan="2"><a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Tian_HumanBrain_500k_part1.ipynb">Tian et al. biorxiv 2022 part I</a> - <a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Tian_HumanBrain_500k_part2.ipynb">part II </a> -  <a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Tian_HumanBrain_500k_part3.ipynb">part III</a> (Separated because github doesn't support preview or large notebook)</td>
+    <td colspan="2"><a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Tian_HumanBrain_500k_part1.ipynb">Tian et al. biorxiv 2022 part I</a> - <a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Tian_HumanBrain_500k_part2.ipynb">part II </a> -  <a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Tian_HumanBrain_500k_part3.ipynb">part III</a> (Separated because github doesn't support preview of large notebooks)</td>
   </tr>
   <tr>
     <td colspan="2"><img src="https://github.com/ma-compbio/Higashi/blob/main/figs/gallery/tian_500k.png" width="960">
