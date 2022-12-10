@@ -1,3 +1,7 @@
+# 2022-12-10
+- Add Tian et al. biorxiv to the gallery
+- Add conda support for Fast-Higashi with noarch build.
+
 # 2022-11-27
 - Add more tutorials on fast-higashi
 - Adjust Fast-Higashi API for more user-friendly usage.
