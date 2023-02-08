@@ -11,7 +11,7 @@
   </tr>
 
 <tr>
-    <td colspan="2"><a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Liu_mousehippo_500k.ipynb">Heffel et al. biorxiv 2022</a></td>
+    <td colspan="2"><a href="https://github.com/ma-compbio/Higashi/blob/main/tutorials/FastHigashi_m3c_Heffel_DevHumanBrain_250k%26500k.ipynb">Heffel et al. biorxiv 2022</a></td>
   </tr>
   <tr>
     <td colspan="2"><img src="https://github.com/ma-compbio/Higashi/blob/main/figs/gallery/devbrain_500.png" width="960"></td>
