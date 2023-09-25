@@ -59,18 +59,19 @@ chr1	8000000	  0.016412
 We also provided a script called `CpG_density.py` to calculate the CpG density, which requires the genome reference fasta file (For instance, hg19.fa from UCSC genome browser). To execute the script:
 
 ```bash
-cd Code
-python CpG_density.py [-g FASTA] [-w WINDOW]
+cd higashi
+python CpG_density.py [-g FASTA] [-w WINDOW] [-o OUTPUT]
 
 
 '
 required arguments:
 -g FASTA              The path to the genome reference fasta file.
 -w WINDOW             The window size, should be the same as the imputation resolution.
+-o OUTPUT             The name of the output cpg_density file name, will be used in scAB calling proces
 '
 ```
 
 
-The code would generate a file `cpg_density.txt` at the `Code/` folder, which can be directly used as the `{CALIB_FILE}` in the above single cell A/B compartment calling algorithm.
+The code would generate a file `cpg_density.txt` at the `higashi/` folder, which can be directly used as the `{CALIB_FILE}` in the above single cell A/B compartment calling algorithm.
 
 **Note:** Higashi also supports using the projection matrix calculated based on real bulk Hi-C instead of the pooled scHi-C contact maps. To do that, include the `bulk_path` parameter in the configuration file which records the path to the bulk Hi-C in the .mcool format. 
